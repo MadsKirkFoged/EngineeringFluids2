@@ -1,0 +1,20 @@
+{
+  "source": "IAPWS R8-97, Release on the Static Dielectric Constant of Ordinary Water Substance for Temperatures from 238 K to 873 K and Pressures up to 1000 MPa (1997), https://iapws.org/relguide/Dielec.html, tables 1 and 2.",
+  "about": "g = 1 + sum(n*(rho/rho_c)^i*(T_c/T)^j) + n_supercooled*(rho/rho_c)*(T/T_supercooled - 1)^exponent_supercooled, with rho_c = 322 kg/m3 divided by the molar mass. The polarizability is in C2 m2/J, the dipole moment in C m, the Boltzmann constant in J/K, the Avogadro number in 1/mol, temperatures in K. The release says that the equation extrapolates smoothly up to at least 1200 K.",
+  "cas_number": "7732-18-5",
+  "polarizability": 1.636e-40,
+  "dipole_moment": 6.138e-30,
+  "boltzmann_constant": 1.380658e-23,
+  "avogadro_number": 6.0221367e23,
+  "molar_mass": 0.018015268,
+  "critical_mass_density": 322,
+  "critical_temperature": 647.096,
+  "minimum_temperature": 238,
+  "maximum_temperature": 1200,
+  "n": [0.978224486826, -0.957771379375, 0.237511794148, 0.714692244396, -0.298217036956, -0.108863472196, 0.949327488264e-1, -0.980469816509e-2, 0.165167634970e-4, 0.937359795772e-4, -0.123179218720e-9],
+  "i": [1, 1, 1, 2, 3, 3, 4, 5, 6, 7, 10],
+  "j": [0.25, 1, 2.5, 1.5, 1.5, 2.5, 2, 2, 5, 0.5, 10],
+  "n_supercooled": 0.196096504426e-2,
+  "temperature_supercooled": 228,
+  "exponent_supercooled": -1.2
+}

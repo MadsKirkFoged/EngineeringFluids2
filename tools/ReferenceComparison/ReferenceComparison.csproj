@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+  <ItemGroup>
+    <!-- LibraryWithOriginalNumbers changes the data of the library before it loads it, so the library is not beside the program. -->
+    <ProjectReference Include="..\..\src\CoolPropSharp\CoolPropSharp.csproj" Private="false" ExcludeAssets="runtime" />
+    <None Include="..\..\reference\native\CoolProp.dll" Link="CoolProp.dll" CopyToOutputDirectory="PreserveNewest" />
+    <None Include="..\..\data\mixtures\added_binary_pairs.json" Link="added_binary_pairs.json" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+  <Target Name="CopyLibrary" AfterTargets="Build">
+    <Copy SourceFiles="@(ReferencePath)" Condition="'%(Filename)' == 'CoolPropSharp'" DestinationFolder="$(OutDir)library" />
+  </Target>
+</Project>

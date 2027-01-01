@@ -1,0 +1,16 @@
+{
+  "source": "IAPWS R7-97(2012), table 34",
+  "about": "The coefficients n1 to n10 of the equation that connects pressure and temperature of saturation.",
+  "n": [
+    1167.0521452767,
+    -7.2421316703206e5,
+    -17.073846940092,
+    1.2020824702470e4,
+    -3.2325550322333e6,
+    14.915108613530,
+    -4823.2657361591,
+    4.0511340542057e5,
+    -0.23855557567849,
+    650.17534844798
+  ]
+}

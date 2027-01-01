@@ -1,0 +1,41 @@
+# Printed check values for the fluids in data/added-fluids.
+# The columns are: fluid, T in K, density in mol/L, p in MPa, cv, cp in J/(mol.K), speed of sound in m/s, h in J/mol, s in J/(mol.K),
+# a in J/mol, relative tolerance. A dash stands for a value that is not printed. A density of 1e-9 mol/L stands for the ideal gas.
+
+# K. Gao, J. Wu and E. W. Lemmon (2021), table 10, printed with five digits
+3-Methylpentane       265    8.3    34.550             137.15  176.35       1422.0         -10.806e3          -50.641          -                 5e-5
+3-Methylpentane       465    5.5    3.5131             208.54  278.11       394.10         30.763e3           75.557           -                 5e-5
+3-Methylpentane       506.5  2.78   3.2077             256.17  23439        80.181         47.393e3           109.62           -                 5e-5
+3-Methylpentane       265    1e-9   -                  118.01  126.33       165.44         18.445e3           -                -                 5e-5
+3-Methylpentane       485    0.37   1.2155             207.56  226.94       181.49         53.556e3           127.17           -                 5e-5
+3-Methylpentane       525    3.8    4.7911             230.96  395.25       165.78         49.290e3           112.39           -                 5e-5
+22Dimethylbutane      250    8.3    36.161             131.59  168.49       1433.9         -10.345e3          -52.298          -                 5e-5
+22Dimethylbutane      450    5.5    3.8486             205.79  268.04       392.06         29.468e3           74.872           -                 5e-5
+22Dimethylbutane      490.5  2.78   3.1618             246.60  19168        82.456         45.450e3           108.84           -                 5e-5
+22Dimethylbutane      250    1e-9   -                  113.95  122.26       160.88         16.766e3           -                -                 5e-5
+22Dimethylbutane      470    0.37   1.1921             204.36  222.53       180.54         51.316e3           126.30           -                 5e-5
+22Dimethylbutane      510    3.8    4.8161             229.28  393.39       162.78         47.551e3           112.05           -                 5e-5
+23Dimethylbutane      260    8.3    33.956             137.40  171.90       1402.5         -10.456e3          -50.036          -                 5e-5
+23Dimethylbutane      460    5.5    3.3337             205.01  274.93       394.41         30.364e3           75.593           -                 5e-5
+23Dimethylbutane      501    2.8    3.1802             227.24  18442        86.224         46.717e3           109.37           -                 5e-5
+23Dimethylbutane      260    1e-9   -                  118.98  127.30       163.82         17.850e3           -                -                 5e-5
+23Dimethylbutane      480    0.37   1.2234             205.93  224.34       183.06         52.986e3           127.31           -                 5e-5
+23Dimethylbutane      520    3.8    4.7632             229.10  402.11       161.00         48.689e3           112.32           -                 5e-5
+
+# T. Neumann et al., Int. J. Thermophys. 43 (2022) 10, table 11
+Methyldiethanolamine  300    8.8    34.24192443746     -       -            1678.19027898  -69573.7817233     -181.637635386   -18973.6188846    1e-10
+Methyldiethanolamine  450    0.002  0.00744871480506   -       -            179.208847600  36845.2265967      89.5229352476    -7164.45166728    1e-10
+Methyldiethanolamine  450    8.0    48.7244808160      -       -            1340.61678442  -21786.4514408     -58.0926672581   -1735.31127665    1e-10
+Methyldiethanolamine  650    0.15   0.734093733106     -       -            195.867090294  98393.5571582      164.978786518    -13736.6122991    1e-10
+Methyldiethanolamine  700    5.5    9.1216579481       -       -            448.771720946  77820.0427056      125.601855713    -11759.7395565    1e-10
+
+# B. Betken et al. (2023), table 17. The liquid pressures differ in the seventh digit, as much as the last printed digit of a coefficient
+# changes them.
+1-Hexene              300    0.001  0.002490162        -       130.2264437  177.6851621    23687.70871        99.94829959      -8786.943313      2e-6
+1-Hexene              300    8      6.036182516        -       182.8600112  1105.511473    -6538.475027       -22.9515988      -407.518201       2e-6
+1-Hexene              450    5.8    1.450738906        -       257.9030576  403.7924555    25284.94461        63.84057209      -3693.440233      2e-6
+1-Hexene              450    0.07   0.250858298        -       187.3573887  207.5147257    46846.16148        124.0529255      -12561.34495      2e-6
+1-Hexene              600    3      8.033819707        -       304.1341828  197.8662261    66611.43496        140.0031906      -20068.41931      2e-6
+
+# B. A. Younglove, NBS TN 1048 (1982), appendix C, printed with four or five digits
+NitrogenTrifluoride   300    14.3859 35                 50.03   80.58        412.4          5732.9             197.40           -                 1e-4

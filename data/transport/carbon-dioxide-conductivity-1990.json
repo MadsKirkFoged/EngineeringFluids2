@@ -1,0 +1,6 @@
+{
+  "source": "V. Vesovic et al., J. Phys. Chem. Ref. Data 19 (1990) 763",
+  "about": "Dilute gas. c: internal heat capacity, factors of (T/100 K)^1, ^0, ^-1, ^-2, ^-3. b: collision integral, factors of 1/T* to the power 0, 1, 2, ...",
+  "c": [2.387869e-2, 4.350794, -10.33404, 7.981590, -1.940558],
+  "b": [0.4226159, 0.6280115, -0.5387661, 0.6735941, 0, 0, -0.4362677, 0.2255388]
+}

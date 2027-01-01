@@ -1,0 +1,31 @@
+{
+  "source": "A. H. Harvey and E. W. Lemmon, Method for Estimating the Dielectric Constant of Natural Gas Mixtures, Int. J. Thermophys. 26 (2005) 31-46, https://doi.org/10.1007/s10765-005-2351-5, table II.",
+  "about": "P/rho = a[0] + a[1]*(T/T0 - 1) + a_mu/T + (b[0] + b[1]*(T0/T - 1))*rho + (c[0] + c[1]*(T0/T - 1))*rho^d with T0 = 273.16 K, rho in mol/cm3 and P/rho in cm3/mol. For the dielectric constant e, the polarization P is (e - 1)/(e + 2) for clausius_mossotti and (e - 1)*(2*e + 1)/(9*e) for kirkwood.",
+  "about_minimum_temperature": "Only helium has one, and it is not from the article. Its b[1] belongs to gas far above the boiling point. For the saturated liquid the equation gives 1.057 at 4.2 K, but R. J. Donnelly and C. F. Barenghi, J. Phys. Chem. Ref. Data 27 (1998) 1217, recommend 1.0493. Above 50 K the term with b[1] changes e by less than 0.001 up to 0.04 mol/cm3.",
+  "reference_temperature": 273.16,
+  "fluids": [
+    {"name": "Helium", "cas_number": "7440-59-7", "polarization": "clausius_mossotti", "a": [0.517254, 0], "a_mu": 0, "b": [-0.203, 0.039], "c": [7.47, 0], "d": 2, "minimum_temperature": 50},
+    {"name": "Neon", "cas_number": "7440-01-9", "polarization": "clausius_mossotti", "a": [0.9969, 0], "a_mu": 0, "b": [-0.109, 0.0708], "c": [-2.88, -1.0], "d": 2},
+    {"name": "Argon", "cas_number": "7440-37-1", "polarization": "clausius_mossotti", "a": [4.1414, 0], "a_mu": 0, "b": [1.597, 0.262], "c": [-117.9, 0], "d": 2.1},
+    {"name": "Krypton", "cas_number": "7439-90-9", "polarization": "clausius_mossotti", "a": [6.273, 0], "a_mu": 0, "b": [6.485, 13.48], "c": [-82.51, -170.4], "d": 1.7},
+    {"name": "Xenon", "cas_number": "7440-63-3", "polarization": "clausius_mossotti", "a": [10.122, 0], "a_mu": 0, "b": [31.97, 46.97], "c": [-948.4, 0], "d": 1.7},
+    {"name": "Hydrogen", "cas_number": "1333-74-0", "polarization": "clausius_mossotti", "a": [2.0306, 0.0056], "a_mu": 0, "b": [0.181, 0.021], "c": [-7.4, 0], "d": 2},
+    {"name": "ParaHydrogen", "cas_number": "1333-74-0p", "polarization": "clausius_mossotti", "a": [2.0297, 0.0069], "a_mu": 0, "b": [0.181, 0.021], "c": [-7.4, 0], "d": 2},
+    {"name": "Nitrogen", "cas_number": "7727-37-9", "polarization": "clausius_mossotti", "a": [4.3872, 0.00226], "a_mu": 0, "b": [2.206, 1.135], "c": [-169.0, -35.83], "d": 2.1},
+    {"name": "Oxygen", "cas_number": "7782-44-7", "polarization": "clausius_mossotti", "a": [3.9578, 0.0065], "a_mu": 0, "b": [0.575, 1.028], "c": [-8.96, -5.15], "d": 1.5},
+    {"name": "CarbonDioxide", "cas_number": "124-38-9", "polarization": "clausius_mossotti", "a": [7.3455, 0.00335], "a_mu": 0, "b": [83.93, 145.1], "c": [-578.8, -1012], "d": 1.55},
+    {"name": "Methane", "cas_number": "74-82-8", "polarization": "clausius_mossotti", "a": [6.5443, 0.0133], "a_mu": 0, "b": [8.4578, 3.7196], "c": [-352.97, -100.65], "d": 2},
+    {"name": "Ethylene", "cas_number": "74-85-1", "polarization": "clausius_mossotti", "a": [10.725, 0], "a_mu": 0, "b": [55.19, 49.5], "c": [-2045, -1154], "d": 1.9},
+    {"name": "Ethane", "cas_number": "74-84-0", "polarization": "clausius_mossotti", "a": [11.1552, 0.0112], "a_mu": 0, "b": [36.759, 23.639], "c": [-808.03, -378.84], "d": 1.75},
+    {"name": "n-Propane", "cas_number": "74-98-6", "polarization": "kirkwood", "a": [15.850, 0.036], "a_mu": 42.97, "b": [172.75, 505.67], "c": [-388.21, -2078.8], "d": 1.35},
+    {"name": "n-Butane", "cas_number": "106-97-8", "polarization": "clausius_mossotti", "a": [20.611, 0.020], "a_mu": 15.23, "b": [66.64, 24.44], "c": [-7461.2, -1983.6], "d": 2},
+    {"name": "IsoButane", "cas_number": "75-28-5", "polarization": "clausius_mossotti", "a": [20.534, 0.020], "a_mu": 106.1, "b": [126.25, 52.91], "c": [-7501.4, -2672.9], "d": 1.9},
+    {"name": "n-Pentane", "cas_number": "109-66-0", "polarization": "clausius_mossotti", "a": [25.39, 0.025], "a_mu": 29.84, "b": [78.39, 54.15], "c": [-12480, -4800.0], "d": 2},
+    {"name": "Isopentane", "cas_number": "78-78-4", "polarization": "clausius_mossotti", "a": [25.31, 0.025], "a_mu": 73.69, "b": [108.9, 63.68], "c": [-15447, -5449.3], "d": 2},
+    {"name": "n-Hexane", "cas_number": "110-54-3", "polarization": "clausius_mossotti", "a": [30.18, 0.030], "a_mu": 29.84, "b": [222.31, 232.62], "c": [-36872, -25733], "d": 2},
+    {"name": "n-Heptane", "cas_number": "142-82-5", "polarization": "clausius_mossotti", "a": [34.96, 0.035], "a_mu": 29.84, "b": [162.24, 308.90], "c": [-37446, -39684], "d": 2},
+    {"name": "n-Octane", "cas_number": "111-65-9", "polarization": "clausius_mossotti", "a": [39.74, 0.040], "a_mu": 29.84, "b": [348.01, 494.18], "c": [-76838, -65772], "d": 2},
+    {"name": "n-Nonane", "cas_number": "111-84-2", "polarization": "clausius_mossotti", "a": [44.53, 0.045], "a_mu": 29.84, "b": [286.27, 529.31], "c": [-83471, -90493], "d": 2},
+    {"name": "n-Decane", "cas_number": "124-18-5", "polarization": "clausius_mossotti", "a": [49.32, 0.050], "a_mu": 29.84, "b": [220.15, -316.3], "c": [-88358, 53511], "d": 2}
+  ]
+}

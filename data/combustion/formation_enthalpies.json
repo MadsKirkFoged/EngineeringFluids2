@@ -1,0 +1,15 @@
+{
+  "source": "NIST Chemistry WebBook, SRD 69, https://webbook.nist.gov, gas phase thermochemistry data. Each entry names the publication of the measurement.",
+  "remark": [
+    "Enthalpies of formation of the ideal gas at 298.15 K in J/mol, for fluids whose own files have none.",
+    "Left out: propylene glycol, because the WebBook lists -421, -429.8 and -435.3 kJ/mol, which differ by more than their uncertainties, and the methyl esters, because it has none for the gas."
+  ],
+  "enthalpies": [
+    {"fluid": "o-Xylene", "value": 19000, "uncertainty": 1100, "source": "Prosen, Gilmont and Rossini (1945)"},
+    {"fluid": "m-Xylene", "value": 17200, "uncertainty": 750, "source": "Prosen, Johnson and Rossini (1946)"},
+    {"fluid": "p-Xylene", "value": 17900, "uncertainty": 1000, "source": "Prosen, Johnson and Rossini (1946)"},
+    {"fluid": "n-Undecane", "value": -270300, "uncertainty": 1300, "source": "Prosen and Rossini (1945)"},
+    {"fluid": "n-Dodecane", "value": -290900, "uncertainty": 1400, "source": "Prosen and Rossini (1945)"},
+    {"fluid": "Tetrahydrofuran", "value": -184200, "uncertainty": 710, "source": "Pell and Pilcher (1965)"}
+  ]
+}

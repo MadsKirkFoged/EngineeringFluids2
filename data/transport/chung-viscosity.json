@@ -1,0 +1,7 @@
+{
+  "source": "T.-H. Chung et al., Ind. Eng. Chem. Res. 27 (1988) 671, table II",
+  "about": "Universal coefficients A = a0 + a1*w + a2*mu^4 with acentric factor w and reduced dipole moment mu. The paper has a fourth column for associating fluids, which no fluid here uses.",
+  "a0": [ 6.32402,  0.12102e-2,  5.28346, 6.62263, 19.7454, -1.89992, 24.2745,  0.79716,    -0.23816,    0.68629e-1],
+  "a1": [50.41190, -0.11536e-2, 254.209, 38.0957,   7.63034, -12.5367, 3.44945, 1.11764,     0.67695e-1, 0.34793   ],
+  "a2": [-51.68010, -0.62571e-2, -168.481, -8.46414, -14.3544, 4.98529, -11.2913, 0.12348e-1, -0.81630,  0.59256   ]
+}

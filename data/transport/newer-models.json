@@ -1,0 +1,234 @@
+{
+  "about": "Correlations of publications that are newer than those in CoolProp 8.1.0, and of fluids for which CoolProp has none. The models have the format of the fluid files; formulas give SI units. molecule: Lennard-Jones diameter in m, well depth in K and factor Fc of the dilute gas. critical: amplitude GAMMA, amplitude zeta0 of the correlation length in m, and inverse cut-off wave number in m. Surface tension: sum of a*(1 - T/Tc)^n in N/m.",
+  "sources": {
+    "Sotiriadou-IJT-2025-acetone": "S. G. Sotiriadou, E. Ntonti, M. J. Assael and M. L. Huber, Int. J. Thermophys. 46 (2025) 3, doi 10.1007/s10765-024-03465-6",
+    "Sotiriadou-IJT-2025-argon": "S. G. Sotiriadou, K. D. Antoniadis, M. J. Assael and M. L. Huber, Int. J. Thermophys. 46 (2025) 133, doi 10.1007/s10765-025-03603-8",
+    "Sotiriadou-IJT-2023-ethanol": "S. Sotiriadou, E. Ntonti, D. Velliadou, K. D. Antoniadis, M. J. Assael and M. L. Huber, Int. J. Thermophys. 44 (2023) 40, doi 10.1007/s10765-022-03149-z, with the published correction of equation 12",
+    "Velliadou-2022-R134a": "D. Velliadou, M. J. Assael and M. L. Huber, Reference Correlation for the Viscosity of 1,1,1,2-tetrafluoroethane (R-134a) from the Triple Point to 438 K and up to 70 MPa (2022), manuscript of the authors",
+    "Assael-2026-neon": "M. J. Assael, S. G. Sotiriadou, M. Thol and M. L. Huber, Reference Correlation of the Thermal Conductivity of Neon, manuscript of the authors (2026)",
+    "Perkins-2020-R1336mzzZ": "R. A. Perkins and M. L. Huber, Measurement and Correlation of the Thermal Conductivity of cis-1,1,1,4,4,4-hexafluoro-2-butene, manuscript of the authors (2020)",
+    "Perkins-EF-2011": "R. A. Perkins and M. L. Huber, Energy & Fuels 25 (2011) 2383",
+    "Akasaka-IJT-2023-R1336mzzE": "R. Akasaka, M. L. Huber, L. D. Simoni and E. W. Lemmon, A Helmholtz Energy Equation of State for trans-1,1,1,4,4,4-Hexafluoro-2-butene [R-1336mzz(E)] and an Auxiliary Extended Corresponding States Model for the Transport Properties, manuscript of the authors for Int. J. Thermophys. (2023)",
+    "Iwasaki-TJSRAE-2020": "S. Iwasaki, C. Kondou and Y. Higashi, Trans. JSRAE 37 (2020) 73, doi 10.11322/tjsrae.19-36TG_EM_OA, table 1"
+  },
+  "fluids": {
+    "Acetone": {
+      "cas": "67-64-1",
+      "molecule": { "sigma": 0.490e-9, "epsilon_over_k": 432 },
+      "viscosity": {
+        "BibTeX": "Sotiriadou-IJT-2025-acetone",
+        "dilute": {
+          "type": "expression", "state_variables": ["T"],
+          "formula": "let Tr = T/Tc\n1e-6*sum(i: a[i]*Tr^i)/sum(i: b[i]*Tr^i)",
+          "constants": { "Tc": 508.1 },
+          "arrays": {
+            "a": [0.931015, 13.4773, -6.84412, 3.30874, 4.78248, -1.45555, 0.149281],
+            "b": [1.46335, -1.36059, 1]
+          }
+        },
+        "initial_density": {
+          "type": "Rainwater-Friend",
+          "b": [-19.5728810, 219.739990, -1015.32260, 2471.01251, -3375.17170, 2491.65970, -787.260860, 14.0854550, -0.346641580],
+          "t": [0, -0.25, -0.5, -0.75, -1, -1.25, -1.5, -2.5, -5.5]
+        },
+        "higher_order": {
+          "type": "expression", "state_variables": ["T", "Dmass"],
+          "formula": "let Tr = T/Tc\nlet r = Dmass/rhoc\n1e-6*r^(2/3)*Tr^0.5*(f0*r + (f1 + f2*r + f3*r^5 + f4*Tr^2*r^8)/(Tr + f5*r))",
+          "constants": {
+            "Tc": 508.1, "rhoc": 272.971958, "f0": 6.2435628350, "f1": 0.16610522013, "f2": 8.9088278828, "f3": 0.16610522013,
+            "f4": 0.69857927082e-2, "f5": -0.88521102246e-1
+          }
+        }
+      },
+      "conductivity": {
+        "BibTeX": "Sotiriadou-IJT-2025-acetone",
+        "dilute": {
+          "type": "ratio_of_polynomials", "T_reducing": 508.1,
+          "A": [-5.98797e-3, 46.9565e-3, -149.748e-3, 241.207e-3, -43.1278e-3, 3.52029e-3], "n": [0, 1, 2, 3, 4, 5],
+          "B": [-0.614176, 2.57584, 1], "m": [0, 1, 2]
+        },
+        "residual": {
+          "type": "polynomial", "T_reducing": 508.1, "rhomass_reducing": 272.971958,
+          "B": [149.900120e-3, -223.191952e-3, 130.528948e-3, -29.0922187e-3, 2.14538883e-3, -59.8846154e-3, 117.823591e-3, -70.7635055e-3, 14.9380192e-3, -0.506124251e-3],
+          "d": [1, 2, 3, 4, 5, 1, 2, 3, 4, 5], "t": [0, 0, 0, 0, 0, -1, -1, -1, -1, -1]
+        },
+        "critical": { "type": "simplified_Olchowy_Sengers", "GAMMA": 0.052, "zeta0": 0.196e-9, "qD_inverse": 0.586e-9, "R0": 1.02, "gamma": 1.239 }
+      }
+    },
+    "Neon": {
+      "cas": "7440-01-9",
+      "conductivity": {
+        "BibTeX": "Assael-2026-neon",
+        "dilute": {
+          "type": "expression", "state_variables": ["T"],
+          "formula": "1e-3*T^0.5/sum(i: a[i]*T^(n[i]/6)*exp(-T^(m[i]/6)))",
+          "arrays": {
+            "a": [0.47456629502, 5.0382627053, 0.88404800309, 4.1801012690, -2.3521889815, -0.15416266259e-4, 0.10166708819e-1, 0.14197148158],
+            "n": [0, 0, 1, 2, 7, 8, 12, 13],
+            "m": [0, 2, 1, 3, 4, 1, 3, 6]
+          }
+        },
+        "residual": {
+          "type": "polynomial", "T_reducing": 44.4, "rhomass_reducing": 486.3139,
+          "B": [11.3517e-3, 7.25074e-3, 4.46114e-3, -3.45890e-3, 0.993219e-3, 0.767249e-3, -0.919057e-3, 0.675233e-3, 0.182137e-3, -0.0836462e-3],
+          "d": [1, 2, 3, 4, 5, 1, 2, 3, 4, 5], "t": [0, 0, 0, 0, 0, -1, -1, -1, -1, -1]
+        },
+        "critical": { "type": "simplified_Olchowy_Sengers", "GAMMA": 0.060, "zeta0": 0.131e-9, "qD_inverse": 0.330e-9, "R0": 1.02, "gamma": 1.239 }
+      }
+    },
+    "MethylOleate": {
+      "cas": "112-62-9",
+      "conductivity": {
+        "BibTeX": "Perkins-EF-2011",
+        "dilute": {
+          "type": "ratio_of_polynomials", "T_reducing": 782.0,
+          "A": [-0.000271250, 0.00259365, 0.0350241, -0.00902273], "n": [0, 1, 2, 3], "B": [1], "m": [0]
+        },
+        "residual": {
+          "type": "polynomial", "T_reducing": 782.0, "rhomass_reducing": 241.0,
+          "B": [-0.0410106, 0.0328443, -0.00418506, 0.0606657, -0.0498407, 0.0121752],
+          "d": [1, 2, 3, 1, 2, 3], "t": [0, 0, 0, -1, -1, -1]
+        },
+        "critical": { "type": "simplified_Olchowy_Sengers", "GAMMA": 0.0496, "zeta0": 0.194e-9, "qD_inverse": 0.875e-9, "R0": 1.03, "gamma": 1.239 }
+      }
+    },
+    "MethylLinoleate": {
+      "cas": "112-63-0",
+      "conductivity": {
+        "BibTeX": "Perkins-EF-2011",
+        "dilute": {
+          "type": "ratio_of_polynomials", "T_reducing": 799.0,
+          "A": [-0.000109042, 0.00240543, 0.0407364, -0.0105928], "n": [0, 1, 2, 3], "B": [1], "m": [0]
+        },
+        "residual": {
+          "type": "polynomial", "T_reducing": 799.0, "rhomass_reducing": 238.05,
+          "B": [-0.0713126, 0.0466421, -0.00557406, 0.0989415, -0.0657850, 0.0128922],
+          "d": [1, 2, 3, 1, 2, 3], "t": [0, 0, 0, -1, -1, -1]
+        },
+        "critical": { "type": "simplified_Olchowy_Sengers", "GAMMA": 0.0496, "zeta0": 0.194e-9, "qD_inverse": 0.875e-9, "R0": 1.03, "gamma": 1.239 }
+      }
+    },
+    "R1336mzz(Z)": {
+      "cas": "692-49-9",
+      "conductivity": {
+        "BibTeX": "Perkins-2020-R1336mzzZ",
+        "dilute": {
+          "type": "ratio_of_polynomials", "T_reducing": 444.5,
+          "A": [0.001], "n": [0.5], "B": [0.033207, -0.089513, 0.101275], "m": [0, -0.5, -1]
+        },
+        "residual": {
+          "type": "polynomial", "T_reducing": 444.5, "rhomass_reducing": 499.386464,
+          "B": [0.0182670, 0.105672, -0.119719, 0.0431845, -0.00497023, -0.0138014, -0.0756253, 0.0919892, -0.0327931, 0.00384035],
+          "d": [1, 2, 3, 4, 5, 1, 2, 3, 4, 5], "t": [0, 0, 0, 0, 0, -1, -1, -1, -1, -1]
+        },
+        "critical": { "type": "simplified_Olchowy_Sengers", "GAMMA": 0.058, "zeta0": 0.221e-9, "qD_inverse": 0.955e-9, "R0": 1.02, "gamma": 1.239 }
+      },
+      "surface_tension": { "BibTeX": "Iwasaki-TJSRAE-2020", "Tc": 444.50, "a": [54.39e-3], "n": [1.24] }
+    },
+    "R1336mzz(E)": {
+      "cas": "66711-86-2",
+      "molecule": { "sigma": 0.5531e-9, "epsilon_over_k": 320.44, "Fc": 0.761917 },
+      "viscosity": {
+        "BibTeX": "Akasaka-IJT-2023-R1336mzzE", "type": "ECS", "reference_fluid": "R134a",
+        "psi": { "a": [1.0576, -1.62884e-2], "t": [0, 1], "rhomolar_reducing": 3129 }
+      },
+      "surface_tension": {
+        "note": "The authors call this equation provisional.",
+        "BibTeX": "Iwasaki-TJSRAE-2020", "Tc": 403.53, "a": [53.71e-3], "n": [1.27]
+      }
+    },
+    "R1123": {
+      "cas": "359-11-5",
+      "surface_tension": { "BibTeX": "Iwasaki-TJSRAE-2020", "Tc": 331.73, "a": [61.02e-3], "n": [1.30] }
+    },
+    "R1224YDZ": {
+      "cas": "111512-60-8",
+      "surface_tension": { "BibTeX": "Iwasaki-TJSRAE-2020", "Tc": 428.69, "a": [57.02e-3], "n": [1.265] }
+    },
+    "R1233zd(E)": {
+      "cas": "102687-65-0",
+      "surface_tension": {
+        "note": "The equation is that of C. Kondou et al. (2015), as the table repeats it.",
+        "BibTeX": "Iwasaki-TJSRAE-2020", "Tc": 439.60, "a": [61.95e-3], "n": [1.277]
+      }
+    },
+    "R1243zf": {
+      "cas": "677-21-4",
+      "surface_tension": {
+        "note": "The equation is that of C. Kondou et al. (2015), as the table repeats it.",
+        "BibTeX": "Iwasaki-TJSRAE-2020", "Tc": 376.95, "a": [53.30e-3], "n": [1.247]
+      }
+    },
+    "Ethanol": {
+      "cas": "64-17-5",
+      "molecule": { "sigma": 0.479e-9, "epsilon_over_k": 265 },
+      "viscosity": {
+        "BibTeX": "Sotiriadou-IJT-2023-ethanol",
+        "dilute": {
+          "type": "expression", "state_variables": ["T"],
+          "formula": "let Tr = T/Tc\n1e-6*sum(i: b[i]*Tr^i)/(c0 + c1*Tr)",
+          "constants": { "Tc": 514.71, "c0": -0.0281703, "c1": 1.00 },
+          "arrays": { "b": [0.422373, -3.78868, 23.8708, -7.89204, 2.09783, -0.247702] }
+        },
+        "initial_density": {
+          "type": "Rainwater-Friend",
+          "b": [-19.572881, 219.73999, -1015.3226, 2471.0125, -3375.1717, 2491.6597, -787.26086, 14.085455, -0.34664158],
+          "t": [0, -0.25, -0.5, -0.75, -1, -1.25, -1.5, -2.5, -5.5]
+        },
+        "higher_order": {
+          "type": "expression", "state_variables": ["T", "Dmass"],
+          "formula": "let Tr = T/Tc\nlet r = Dmass/rhoc\n1e-6*r^(2/3)*Tr^0.5*(f0*r^2 + f1*r^8/(Tr^2*((Tr^2 - 1) + Tr^2*r^2)))",
+          "constants": { "Tc": 514.71, "rhoc": 273.186, "f0": 8.32575272, "f1": 9.66535242e-2 }
+        }
+      }
+    },
+    "Argon": {
+      "cas": "7440-37-1",
+      "molecule": { "sigma": 0.33501e-9, "epsilon_over_k": 143.235 },
+      "viscosity": {
+        "BibTeX": "Sotiriadou-IJT-2025-argon",
+        "dilute": {
+          "type": "expression", "state_variables": ["T"],
+          "formula": "let L = ln(T/298.15)\n1e-6*22.5666*exp(sum(i: a[i]*L^(i + 1)))",
+          "arrays": {
+            "a": [8.395115e-1, -1.062564e-1, 1.065796e-2, 1.879809e-2, -8.881774e-3, -9.613779e-5, 1.404406e-3, -4.321739e-4, -2.544782e-5, 4.398471e-5, -9.997908e-6, 7.753453e-7]
+          }
+        },
+        "initial_density": {
+          "type": "Rainwater-Friend",
+          "b": [-0.2571, 3.033, 1.144, -5.586, 3.089, -0.8824, -0.03856], "t": [0, -1, -2, -3, -4, -5, -6]
+        },
+        "higher_order": {
+          "type": "expression", "state_variables": ["T", "Dmass"],
+          "formula": "let Tr = T/Tc\nlet r = Dmass/rhoc\n1e-6*r^(2/3)*Tr^0.5*(f1*r + f2*r^2/Tr + (f1*r - r^2)/Tr^5 + (r - f3*r^5)/(r - f4 - Tr) - f5)",
+          "constants": {
+            "Tc": 150.687, "rhoc": 535.6, "f1": 3.62648753859904, "f2": 6.655428299399591, "f3": 0.397511608257391,
+            "f4": 2.6697983930209, "f5": 0.0472018570860789
+          }
+        }
+      }
+    },
+    "R134a": {
+      "cas": "811-97-2",
+      "molecule": { "sigma": 0.48499e-9, "epsilon_over_k": 277.99 },
+      "viscosity": {
+        "BibTeX": "Velliadou-2022-R134a",
+        "dilute": {
+          "type": "expression", "state_variables": ["T"],
+          "formula": "let c = T^(1/3)\n1e-6*T^0.5/(f1*T*exp(-2*c) + (f2 + f3*exp(-c))/c + f4*exp(-1/c))",
+          "constants": { "f1": -17.2940, "f2": 11.15987, "f3": 292.165, "f4": -0.296506 }
+        },
+        "initial_density": {
+          "type": "Rainwater-Friend",
+          "b": [-19.572881, 219.73999, -1015.3226, 2471.0125, -3375.1717, 2491.6597, -787.26086, 14.085455, -0.34664158],
+          "t": [0, -0.25, -0.5, -0.75, -1, -1.25, -1.5, -2.5, -5.5]
+        },
+        "higher_order": {
+          "type": "expression", "state_variables": ["T", "Dmass"],
+          "formula": "let Tr = T/Tc\nlet r = Dmass/rhoc\n1e-6*r^(2/3)*Tr^0.5*(c0 + c1*r + c2*r^4/Tr + c3*r^14/Tr^2)",
+          "constants": { "Tc": 374.21, "rhoc": 511.9, "c0": -1.9049809e-1, "c1": 1.4914096e1, "c2": 2.1132461, "c3": 1.8611635e-5 }
+        }
+      }
+    }
+  }
+}

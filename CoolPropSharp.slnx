@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/CoolPropSharp/CoolPropSharp.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/CoolPropSharp.Tests/CoolPropSharp.Tests.csproj" />
+  </Folder>
+  <Folder Name="/tools/">
+    <Project Path="tools/Benchmark/Benchmark.csproj" />
+    <Project Path="tools/FluidFiles/FluidFiles.csproj" />
+    <Project Path="tools/ReferenceComparison/ReferenceComparison.csproj" />
+  </Folder>
+</Solution>

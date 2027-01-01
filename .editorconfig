@@ -1,0 +1,192 @@
+# The style of this project, for editors and for the build.
+# docs/ARCHITECTURE.md, "Rules for readable code", has the rules that no tool can check.
+#
+# A rule with "severity = warning" is checked by every build, and a warning stops the build
+# (TreatWarningsAsErrors in Directory.Build.props). The other settings only tell an editor what to offer.
+root = true
+
+[*]
+charset = utf-8
+indent_style = space
+insert_final_newline = true
+trim_trailing_whitespace = true
+# No end_of_line: some files have Windows line ends and some have Unix ones, and both work.
+
+[*.{csproj,props,slnx,json,xml}]
+indent_size = 2
+
+# Two spaces at the end of a line are a line break in Markdown.
+[*.md]
+trim_trailing_whitespace = false
+
+# Windows PowerShell 5.1 reads a script without a byte order mark in the ANSI code page.
+[*.ps1]
+charset = utf-8-bom
+indent_size = 4
+
+# The data files stay as they came from CoolProp and from tools/FluidFiles.
+[data/**]
+charset = unset
+indent_size = unset
+insert_final_newline = unset
+trim_trailing_whitespace = unset
+
+[*.cs]
+indent_size = 4
+max_line_length = 140
+
+# ---- Layout ----
+
+csharp_style_namespace_declarations = file_scoped
+csharp_using_directive_placement = outside_namespace
+dotnet_sort_system_directives_first = true
+dotnet_separate_import_directive_groups = false
+csharp_prefer_braces = true
+csharp_new_line_before_open_brace = all
+csharp_indent_case_contents = true
+csharp_indent_switch_labels = true
+csharp_preserve_single_line_statements = false
+
+# ---- Language ----
+
+# Built-in types are written out. "var" is for a right side that names the type already.
+csharp_style_var_for_built_in_types = false
+csharp_style_var_when_type_is_apparent = true
+csharp_style_var_elsewhere = false
+
+# One expression is written with "=>", whatever kind of member it is.
+csharp_style_expression_bodied_methods = true
+csharp_style_expression_bodied_constructors = true
+csharp_style_expression_bodied_operators = true
+csharp_style_expression_bodied_properties = true
+csharp_style_expression_bodied_indexers = true
+csharp_style_expression_bodied_accessors = true
+csharp_style_expression_bodied_lambdas = true
+csharp_style_expression_bodied_local_functions = true
+
+# Formulas are written as in the publications, without brackets that the rules of arithmetic make unnecessary.
+# A mix of "and" and "or" gets brackets.
+dotnet_style_parentheses_in_arithmetic_binary_operators = never_if_unnecessary
+dotnet_style_parentheses_in_relational_binary_operators = never_if_unnecessary
+dotnet_style_parentheses_in_other_binary_operators = always_for_clarity
+dotnet_style_parentheses_in_other_operators = never_if_unnecessary
+
+dotnet_style_qualification_for_field = false
+dotnet_style_qualification_for_property = false
+dotnet_style_qualification_for_method = false
+dotnet_style_qualification_for_event = false
+dotnet_style_predefined_type_for_locals_parameters_members = true
+dotnet_style_predefined_type_for_member_access = true
+dotnet_style_require_accessibility_modifiers = for_non_interface_members
+dotnet_style_readonly_field = true
+csharp_style_prefer_primary_constructors = true
+csharp_style_unused_value_expression_statement_preference = discard_variable
+csharp_style_unused_value_assignment_preference = discard_variable
+
+# ---- Names. Rule 9 in ARCHITECTURE.md. The build checks them (IDE1006). ----
+
+dotnet_naming_style.pascal_case.capitalization = pascal_case
+
+dotnet_naming_style.underscore_camel_case.capitalization = camel_case
+dotnet_naming_style.underscore_camel_case.required_prefix = _
+
+dotnet_naming_style.s_underscore_camel_case.capitalization = camel_case
+dotnet_naming_style.s_underscore_camel_case.required_prefix = s_
+
+dotnet_naming_style.interface_name.capitalization = pascal_case
+dotnet_naming_style.interface_name.required_prefix = I
+
+# Constants are written like properties, also inside a method.
+dotnet_naming_symbols.constants.applicable_kinds = field, local
+dotnet_naming_symbols.constants.required_modifiers = const
+dotnet_naming_rule.constants_are_written_like_properties.symbols = constants
+dotnet_naming_rule.constants_are_written_like_properties.style = pascal_case
+dotnet_naming_rule.constants_are_written_like_properties.severity = warning
+
+dotnet_naming_symbols.private_static_fields.applicable_kinds = field
+dotnet_naming_symbols.private_static_fields.applicable_accessibilities = private
+dotnet_naming_symbols.private_static_fields.required_modifiers = static
+dotnet_naming_rule.private_static_fields_start_with_s.symbols = private_static_fields
+dotnet_naming_rule.private_static_fields_start_with_s.style = s_underscore_camel_case
+dotnet_naming_rule.private_static_fields_start_with_s.severity = warning
+
+dotnet_naming_symbols.private_fields.applicable_kinds = field
+dotnet_naming_symbols.private_fields.applicable_accessibilities = private
+dotnet_naming_rule.private_fields_start_with_underscore.symbols = private_fields
+dotnet_naming_rule.private_fields_start_with_underscore.style = underscore_camel_case
+dotnet_naming_rule.private_fields_start_with_underscore.severity = warning
+
+dotnet_naming_symbols.interfaces.applicable_kinds = interface
+dotnet_naming_rule.interfaces_start_with_i.symbols = interfaces
+dotnet_naming_rule.interfaces_start_with_i.style = interface_name
+dotnet_naming_rule.interfaces_start_with_i.severity = warning
+
+dotnet_naming_symbols.types_and_members.applicable_kinds = class, struct, enum, delegate, property, method, event, local_function
+dotnet_naming_rule.types_and_members_are_pascal_case.symbols = types_and_members
+dotnet_naming_rule.types_and_members_are_pascal_case.style = pascal_case
+dotnet_naming_rule.types_and_members_are_pascal_case.severity = warning
+
+# ---- Style rules that the build checks ----
+
+# The names above.
+dotnet_diagnostic.IDE1006.severity = warning
+
+# A cast that changes nothing.
+dotnet_diagnostic.IDE0004.severity = warning
+# Using directives that nothing needs.
+dotnet_diagnostic.IDE0005.severity = warning
+# Braces also around one statement.
+dotnet_diagnostic.IDE0011.severity = warning
+# The usual order of modifiers, and "private" is written out.
+dotnet_diagnostic.IDE0036.severity = warning
+dotnet_diagnostic.IDE0040.severity = warning
+# A field that is only set in the constructor is readonly.
+dotnet_diagnostic.IDE0044.severity = warning
+# Brackets in a mix of "and" and "or".
+dotnet_diagnostic.IDE0048.severity = warning
+# Private members that nothing uses, or that are written but never read.
+dotnet_diagnostic.IDE0051.severity = warning
+dotnet_diagnostic.IDE0052.severity = warning
+# Spaces, indentation and line breaks. "dotnet format whitespace" corrects them.
+dotnet_diagnostic.IDE0055.severity = warning
+# A value that is assigned and never used.
+dotnet_diagnostic.IDE0059.severity = warning
+# Using directives stand before the namespace, and the namespace has no braces.
+dotnet_diagnostic.IDE0065.severity = warning
+dotnet_diagnostic.IDE0161.severity = warning
+
+# ---- Quality rules ----
+# Directory.Build.props turns on the rules that Microsoft recommends. These are the differences.
+
+# A sequence that is calculated twice.
+dotnet_diagnostic.CA1851.severity = warning
+
+# "property" and "of" are the right names for parameters. They are keywords only in Visual Basic.
+dotnet_diagnostic.CA1716.severity = none
+# A field or a result has the type that its users need, not the most special one that would be possible.
+dotnet_diagnostic.CA1859.severity = none
+# A method of an object may stay one although it does not use the object yet, when it belongs to what the object offers.
+dotnet_diagnostic.CA1822.severity = suggestion
+
+# Public types are in the namespace CoolPropSharp, whatever their folder is, so that a program needs one using directive.
+# Internal types are in the namespace of their folder.
+dotnet_diagnostic.IDE0130.severity = none
+# A switch with "_ =>" or "default:" is complete.
+dotnet_diagnostic.IDE0010.severity = none
+dotnet_diagnostic.IDE0072.severity = none
+
+# The public members of the library check their arguments.
+[src/**.cs]
+dotnet_diagnostic.CA1062.severity = warning
+
+# The name of a test is a sentence with underscores.
+[tests/**.cs]
+dotnet_diagnostic.CA1707.severity = none
+
+# A short list next to its use reads better than a field elsewhere, and nothing here is called millions of times.
+[{tests,tools}/**.cs]
+dotnet_diagnostic.CA1861.severity = none
+
+# The comparison tool calls the DLL of the original as its header declares it. The speed of these calls does not matter.
+[tools/**.cs]
+dotnet_diagnostic.CA1838.severity = none

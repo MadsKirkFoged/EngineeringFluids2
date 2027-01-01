@@ -1,0 +1,20 @@
+{
+  "source": "D. G. Friend, J. F. Ely and H. Ingham, J. Phys. Chem. Ref. Data 18 (1989) 583",
+  "about": "The correlation has its own viscosity. C: viscosity of the dilute gas in powers -1, -2/3, -1/3, ... of T/174 K. Viscosity numerator and denominator: residual viscosity as a quotient of sums of g*delta^r*tau^s. Conductivity: residual conductivity as a sum of j*delta^r*tau^s.",
+  "C": [-3.0328138281, 16.918880086, -37.189364917, 41.288861858, -24.615921140, 8.9488430959, -1.8739245042, 0.20966101390, -9.6570437074e-3],
+  "viscosity_numerator": {
+    "r": [1, 1, 2, 2, 2, 3, 3, 4, 4],
+    "s": [0, 1, 0, 1, 1.5, 0, 2, 0, 1],
+    "g": [0.41250137, -0.14390912, 0.10366993, 0.40287464, -0.24903524, -0.12953131, 0.06575776, 0.02566628, -0.03716526]
+  },
+  "viscosity_denominator": {
+    "r": [1, 1],
+    "s": [0, 1],
+    "g": [-0.38798341, 0.03533815]
+  },
+  "conductivity": {
+    "r": [1, 3, 4, 4, 5, 5],
+    "s": [0, 0, 0, 1, 0, 1],
+    "j": [2.4149207, 0.55166331, -0.52837734, 0.073809553, 0.24465507, -0.047613626]
+  }
+}

@@ -1,0 +1,100 @@
+# Printed thermal conductivities for the models in data/transport/nistir-8209.json and newer-models.json, in mW/(m.K).
+# The columns are: fluid, temperature in K, name and value of the second input, expected value, relative tolerance.
+# A density of 1e-6 mol/m3 stands for the dilute gas.
+
+# M. L. Huber, NISTIR 8209 (2018), table 8: liquids at 0.9 times the critical temperature and pressure.
+# Five fluids have another equation of state than in the report: see AddedTransportTests.
+3-Methylpentane         455.4  Dmolar  5.639e3    70.6275    0.002
+22Dimethylbutane        441    Dmolar  5.585e3    64.5770    0.002
+23Dimethylbutane        450.5  Dmolar  5.652e3    67.3762    0.002
+n-Docosane              713    Dmolar  1.568e3    74.8713    0.002
+Monoethanolamine        604.3  Dmolar  11.24e3    167.1429   0.002
+Diethanolamine          662.8  Dmolar  7.262e3    142.1576   0.002
+Neopentane              390.4  Dmolar  6.434e3    67.8593    0.002
+Isohexane               447.9  Dmolar  5.581e3    69.8968    0.002
+IsoButene               376.3  Dmolar  8.515e3    73.6222    0.002
+trans-2-Butene          385.7  Dmolar  8.529e3    74.3078    0.002
+cis-2-Butene            392.2  Dmolar  8.669e3    74.2905    0.002
+1-Butene                377.4  Dmolar  8.494e3    72.9207    0.002
+Propyne                 362.1  Dmolar  12.571e3   91.2068    0.002
+CycloPropane            358.5  Dmolar  12.343e3   95.1952    0.002
+DimethylEther           360.3  Dmolar  12.001e3   99.1164    0.002
+DiethylEther              420  Dmolar  7.267e3    80.8456    0.002
+MM                      466.8  Dmolar  3.375e3    62.6223    0.002
+MDM                     508.8  Dmolar  2.366e3    68.7734    0.002
+MD2M                    539.5  Dmolar  1.836e3    68.4771    0.002
+MD3M                    566.1  Dmolar  1.47e3     63.0474    0.01
+MD4M                    587.9  Dmolar  1.229e3    66.3927    0.002
+D4                      527.8  Dmolar  2.176e3    63.1859    0.002
+D5                      556.5  Dmolar  1.718e3    59.4893    0.002
+D6                      581.2  Dmolar  1.371e3    55.3611    0.002
+R40                     374.7  Dmolar  14.671e3   87.6545    0.002
+VinylChloride           382.5  Dmolar  11.537e3   84.5575    0.0035
+R1123                   298.6  Dmolar  12.527e3   73.2468    0.005
+R1243zf                 339.2  Dmolar  8.901e3    59.9260    0.004
+Dichloroethane          505.4  Dmolar  8.821e3    83.6726    0.002
+HFE143m                 340.1  Dmolar  9.488e3    62.6479    0.002
+R1234ze(Z)              380.9  Dmolar  8.511e3    65.5442    0.002
+R245ca                  402.8  Dmolar  8.056e3    65.7107    0.002
+R365MFC                   414  Dmolar  6.494e3    51.7498    0.002
+R1224YDZ                385.8  Dmolar  7.275e3    53.9324    0.01
+R236FA                  358.3  Dmolar  7.465e3    56.8852    0.002
+R236EA                  371.2  Dmolar  7.645e3    57.4730    0.002
+R114                    376.9  Dmolar  6.897e3    45.8090    0.002
+R218                    310.5  Dmolar  6.771e3    41.7675    0.002
+R13I1                   356.8  Dmolar  8.724e3    40.8519    0.002
+RC318                   349.5  Dmolar  6.379e3    50.2769    0.002
+n-Perfluorobutane       347.7  Dmolar  5.405e3    56.5125    0.002
+n-Perfluoropentane      378.9  Dmolar  4.483e3    54.6119    0.002
+n-Perfluorohexane       403.2  Dmolar  3.873e3    54.1785    0.002
+Krypton                 188.5  Dmolar  21.274e3   48.3068    0.002
+HydrogenSulfide         335.8  Dmolar  20.154e3   121.2579   0.002
+CarbonylSulfide         340.9  Dmolar  14.426e3   72.6218    0.002
+CarbonMonoxide          119.6  Dmolar  21.287e3   75.7297    0.002
+NitrousOxide            278.6  Dmolar  20.524e3   100.6284   0.002
+EthyleneOxide             422  Dmolar  14.798e3   100.2750   0.002
+SulfurDioxide           387.6  Dmolar  16.843e3   115.4211   0.002
+Chlorine                375.2  Dmolar  15.957e3   94.8363    0.002
+Fluorine                  130  Dmolar  29.421e3   73.6011    0.002
+HydrogenChloride        292.2  Dmolar  23.87e3    199.4777   0.002
+DimethylCarbonate       501.3  Dmolar  8.3e3      92.2091    0.002
+
+# The same report, table 9
+R143a                311.27    Dmolar  10628.9    65.5116    0.0001
+
+# S. G. Sotiriadou et al., Int. J. Thermophys. 46 (2025) 3
+Acetone                 300    Dmolar  1e-6       11.306     0.0001
+Acetone                 300    Dmass   785        157.66     0.0003
+
+# R. A. Perkins and M. L. Huber, Energy & Fuels 25 (2011) 2383
+MethylOleate            450    Dmass   0.00792667 11.0996    0.0001
+MethylOleate            450    Dmass   764.716    123.794    0.0001
+MethylOleate            450    Dmass   787.08     133.856    0.0001
+MethylLinoleate         450    Dmass   0.00787223 12.2743    0.0001
+MethylLinoleate         450    Dmass   778.176    122.742    0.0001
+MethylLinoleate         450    Dmass   799.16     131.867    0.0001
+
+# R. A. Perkins and M. L. Huber (2020)
+R1336mzz(Z)             300    Dmolar  1e-6       11.056     0.0001
+R1336mzz(Z)             300    Dmass   1363       78.701     0.0001
+R1336mzz(Z)             450    Dmolar  1e-6       22.723     0.0001
+R1336mzz(Z)             450    Dmass   500        53.990     0.0002
+
+# M. J. Assael et al. (2026). The first three are check values, the others stand in the tables for boiling and for
+# compressed neon. A fourth check value next to the critical point is in AddedTransportTests.
+Neon                    300    Dmolar  1e-6       49.4064    0.0001
+Neon                    300    Dmass   77         52.0851    0.0001
+Neon                    300    Dmass   970        136.3796   0.0001
+Neon                    25     Q       0          120.82     0.0005
+Neon                    30     Q       0          102.95     0.0005
+Neon                    35     Q       0          85.968     0.0005
+Neon                    40     Q       0          67.894     0.0005
+Neon                    50     P       10e6       63.146     0.001
+Neon                    75     P       10e6       32.143     0.001
+Neon                    100    P       10e6       30.761     0.001
+Neon                    200    P       10e6       41.157     0.001
+Neon                    50     P       50e6       112.34     0.002
+Neon                    75     P       50e6       84.503     0.001
+Neon                    300    P       50e6       63.113     0.001
+Neon                    75     P       100e6      118.67     0.001
+Neon                    200    P       100e6      79.905     0.001

@@ -1,0 +1,136 @@
+{
+  "about": "Melting and sublimation lines that the fluid files of CoolProp do not contain. They answer questions about the solid and are not a limit for states. T in K, p in Pa. Types of melting lines: as in the fluid files, and logarithmic: p = p_0 + a*ln(T/T_0). Types of sublimation lines: powers_of_inverse_T: ln(p/p_0) = sum of a/T^t. powers_of_Tr: ln(p/p_0) = (T_0/T)*sum of a*(T/T_0)^t. powers_of_distance: ln(p/p_0) = (T_0/T)*sum of a*(1 - T/T_0)^t. differences_of_powers: ln(p/p_0) = sum of a*(1 - (T/T_0)^t). T_max of a sublimation line is the triple point of the equation of state in this library.",
+  "sources": {
+    "Fray-PSS-2009": "N. Fray and B. Schmitt, Planet. Space Sci. 57 (2009) 2053, as reprinted in C. M. Lisse et al., arXiv 2009.02277, table 2, and in A. Schneeberger et al., arXiv 2301.02482, table A.1; nitrogen with all digits from arXiv 2008.10716, table 1. The second reprint has 10.698 for the first number of xenon instead of 10.98, which misses the triple-point pressure by 25 %, and wrong digits for nitrogen. The temperatures at which two parts meet are from the same reprints or, for oxygen and methanol, near the crossing of the two equations. The lowest temperature is about half of the triple-point temperature. This limit was chosen here, where the heat of sublimation that follows from the equations is still smooth. For hydrogen sulfide it is 127 K, because the equation for lower temperatures misses the other one by 19 % there. Left out are nitrous oxide and benzene, which miss the triple-point pressure by 6 and 7 %, and sulfur dioxide, for which the reprint has an unreadable coefficient.",
+    "Lemmon-NISTIR-8608": "E. W. Lemmon, A. H. Harvey and R. Hellmann, NIST IR 8608 (2026), equation 21. Data down to 106 K were used; the deviations grow to 13 % below 110 K.",
+    "Herrig-JPCRD-2018": "S. Herrig et al., J. Phys. Chem. Ref. Data 47 (2018) 043102, equation 9.",
+    "IAPWS-R14-08(2011)": "Pressure along the Melting and Sublimation Curves of Ordinary Water Substance, equation 6.",
+    "Haar-NBSIR-1977": "L. Haar and J. S. Gallagher, NBSIR 77-1409 (1977), equation 13: T = 195.48*exp(4e-5*P) with P in atm. Used up to its crossing with the other equation at 228.76 K.",
+    "Ninet-arXiv-2008": "S. Ninet and F. Datchi, High pressure-high temperature phase diagram of ammonia, arXiv 0801.0913 (2008), equation 4: P in GPa = 0.307 + 1.135*((T/217.34)^1.510 - 1), for 1 to 9 GPa and up to 904 K.",
+    "Harvey-JPCRD-2017": "A. H. Harvey, J. Phys. Chem. Ref. Data 46 (2017) 043102, equation 2.",
+    "Goodwin-NBS-1963": "R. D. Goodwin and L. A. Weber, NBS Technical Note 183 (1963): P in atm = 0.806 + 2352.3*((T/161.364)^1.710 - 1)."
+  },
+  "fluids": {
+    "Ammonia": {
+      "melting_line": {
+        "BibTeX": "Haar-NBSIR-1977, Ninet-arXiv-2008", "type": "Simon", "parts": [
+        { "type": "logarithmic", "T_0": 195.48, "p_0": 0, "T_min": 195.495, "T_max": 228.7611899940, "a": 2533125000 },
+        { "T_0": 217.34, "p_0": 0.307e9, "T_min": 228.7611899940, "T_max": 904, "a": 1.135e9, "c": 1.510 }
+      ] },
+      "sublimation_line": {
+        "BibTeX": "Fray-PSS-2009", "type": "powers_of_inverse_T", "parts": [
+        { "T_min": 98, "T_max": 195.495, "p_0": 1e5, "a": [15.96, -3537, -3.310e4, 1.742e6, -2.995e7], "t": [0, 1, 2, 3, 4] }
+      ] }
+    },
+    "Argon": {
+      "sublimation_line": {
+        "BibTeX": "Fray-PSS-2009", "type": "powers_of_inverse_T", "parts": [
+        { "T_min": 42, "T_max": 83.806, "p_0": 1e5, "a": [10.69, -893.2, -3567, 6.574e4, -4.280e5], "t": [0, 1, 2, 3, 4] }
+      ] }
+    },
+    "CarbonDioxide": {
+      "sublimation_line": {
+        "BibTeX": "Lemmon-NISTIR-8608", "type": "powers_of_distance", "parts": [
+        { "T_min": 110, "T_max": 216.5909, "T_0": 216.5909, "p_0": 0.51795e6, "a": [-14.82, 5.2016, -6.7287], "t": [1, 1.9, 2.3] }
+      ] }
+    },
+    "CarbonDioxide-2026": {
+      "sublimation_line": {
+        "BibTeX": "Lemmon-NISTIR-8608", "type": "powers_of_distance", "parts": [
+        { "T_min": 110, "T_max": 216.5909, "T_0": 216.5909, "p_0": 0.51795e6, "a": [-14.82, 5.2016, -6.7287], "t": [1, 1.9, 2.3] }
+      ] }
+    },
+    "CarbonMonoxide": {
+      "sublimation_line": {
+        "BibTeX": "Fray-PSS-2009", "type": "powers_of_inverse_T", "parts": [
+        { "T_min": 34, "T_max": 61.55, "p_0": 1e5, "a": [10.43, -721.3, -10740, 2.341e5, -2.392e6, 9.478e6], "t": [0, 1, 2, 3, 4, 5] },
+        { "T_min": 61.55, "T_max": 68.16, "p_0": 1e5, "a": [10.25, -748.2, -5843, 3.939e4], "t": [0, 1, 2, 3] }
+      ] }
+    },
+    "Ethane": {
+      "sublimation_line": {
+        "BibTeX": "Fray-PSS-2009", "type": "powers_of_inverse_T", "parts": [
+        { "T_min": 46, "T_max": 90.368, "p_0": 1e5, "a": [15.11, -2207, -2.411e4, 7.744e5, -1.161e7, 6.763e7], "t": [0, 1, 2, 3, 4, 5] }
+      ] }
+    },
+    "Ethylene": {
+      "sublimation_line": {
+        "BibTeX": "Fray-PSS-2009", "type": "powers_of_inverse_T", "parts": [
+        { "T_min": 52, "T_max": 103.989, "p_0": 1e5, "a": [15.40, -2206, -1.216e4, 2.843e5, -2.203e6], "t": [0, 1, 2, 3, 4] }
+      ] }
+    },
+    "HeavyWater": {
+      "sublimation_line": {
+        "BibTeX": "Herrig-JPCRD-2018", "type": "differences_of_powers", "parts": [
+        { "T_min": 210, "T_max": 276.969, "T_0": 276.969, "p_0": 661.59, "a": [-0.1314226e2, 0.3212969e2], "t": [-1.73, -1.42] }
+      ] }
+    },
+    "HydrogenSulfide": {
+      "sublimation_line": {
+        "BibTeX": "Fray-PSS-2009", "type": "powers_of_inverse_T", "parts": [
+        { "T_min": 127, "T_max": 187.7, "p_0": 1e5, "a": [8.933, -726.0, -3.504e5, 2.724e7, -8.582e8], "t": [0, 1, 2, 3, 4] }
+      ] }
+    },
+    "Krypton": {
+      "sublimation_line": {
+        "BibTeX": "Fray-PSS-2009", "type": "powers_of_inverse_T", "parts": [
+        { "T_min": 58, "T_max": 115.77, "p_0": 1e5, "a": [10.77, -1223, -8903, 2.635e5, -4.260e6, 3.575e7, -1.210e8], "t": [0, 1, 2, 3, 4, 5, 6] }
+      ] }
+    },
+    "Methane": {
+      "sublimation_line": {
+        "BibTeX": "Fray-PSS-2009", "type": "powers_of_inverse_T", "parts": [
+        { "T_min": 45, "T_max": 90.6941, "p_0": 1e5, "a": [10.51, -1110, -4341, 1.035e5, -7.910e5], "t": [0, 1, 2, 3, 4] }
+      ] }
+    },
+    "Methanol": {
+      "sublimation_line": {
+        "BibTeX": "Fray-PSS-2009", "type": "powers_of_inverse_T", "parts": [
+        { "T_min": 100, "T_max": 157.36, "p_0": 1e5, "a": [19.18, -5648], "t": [0, 1] },
+        { "T_min": 157.36, "T_max": 175.61, "p_0": 1e5, "a": [17.06, -5314], "t": [0, 1] }
+      ] }
+    },
+    "Neon": {
+      "sublimation_line": {
+        "BibTeX": "Fray-PSS-2009", "type": "powers_of_inverse_T", "parts": [
+        { "T_min": 12, "T_max": 24.56, "p_0": 1e5, "a": [10.61, -308.6, 986.0, -9069, 3.514e4], "t": [0, 1, 2, 3, 4] }
+      ] }
+    },
+    "Nitrogen": {
+      "sublimation_line": {
+        "BibTeX": "Fray-PSS-2009", "type": "powers_of_inverse_T", "parts": [
+        { "T_min": 20, "T_max": 35.61, "p_0": 1e5, "a": [12.404174, -807.35728, -3925.5143, 62965.429, -463269.99, 1324999.3], "t": [0, 1, 2, 3, 4, 5] },
+        { "T_min": 35.61, "T_max": 63.151, "p_0": 1e5, "a": [8.51384232, -458.386541, -19871.6407, 480001.675, -4523786.13], "t": [0, 1, 2, 3, 4] }
+      ] }
+    },
+    "Oxygen": {
+      "sublimation_line": {
+        "BibTeX": "Fray-PSS-2009", "type": "powers_of_inverse_T", "parts": [
+        { "T_min": 27, "T_max": 43.8, "p_0": 1e5, "a": [13.35, -1012, -2971, 2.926e4], "t": [0, 1, 2, 3] },
+        { "T_min": 43.8, "T_max": 54.361, "p_0": 1e5, "a": [10.18, -803.5, -7080, 7.553e4], "t": [0, 1, 2, 3] }
+      ] }
+    },
+    "SulfurHexafluoride": {
+      "melting_line": {
+        "BibTeX": "Harvey-JPCRD-2017", "type": "Simon", "parts": [
+        { "T_0": 223.555, "p_0": 0.231429e6, "T_min": 223.555, "T_max": 270, "a": 223.7e6, "c": 1.555 }
+      ] }
+    },
+    "Water": {
+      "sublimation_line": {
+        "BibTeX": "IAPWS-R14-08(2011)", "type": "powers_of_Tr", "parts": [
+        { "T_min": 50, "T_max": 273.16, "T_0": 273.16, "p_0": 611.657, "a": [-21.2144006, 27.3203819, -6.10598130], "t": [0.00333333333, 1.20666667, 1.70333333] }
+      ] }
+    },
+    "Xenon": {
+      "melting_line": {
+        "BibTeX": "Goodwin-NBS-1963", "type": "Simon", "parts": [
+        { "T_0": 161.364, "p_0": 81667.95, "T_min": 161.4, "T_max": 215.26, "a": 238346797.5, "c": 1.710 }
+      ] },
+      "sublimation_line": {
+        "BibTeX": "Fray-PSS-2009", "type": "powers_of_inverse_T", "parts": [
+        { "T_min": 81, "T_max": 161.4, "p_0": 1e5, "a": [10.98, -1737, -1.332e4, 4.349e5, -7.027e6, 4.447e7], "t": [0, 1, 2, 3, 4, 5] }
+      ] }
+    }
+  }
+}

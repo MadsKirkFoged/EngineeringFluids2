@@ -1,0 +1,8 @@
+{
+  "source": "V. D. Arp, R. D. McCarty and D. G. Friend, NIST Technical Note 1334 (1998). The report is unclear about the viscosity; CoolProp follows REFPROP.",
+  "about": "Coefficients of 1/x, 1, x, x^2 and x^3 with x = ln(T/K).",
+  "dilute": [-0.135311743,   1.00347841,  1.20654649, -0.149564551,  0.012520841],
+  "B":      [-47.5295259,   87.6799309, -42.0741589,   8.33128289,  -0.589252385],
+  "C":      [547.309267,  -904.870586,  431.404928,  -81.4504854,    5.37008433 ],
+  "D":      [-1684.39324, 3331.08630, -1632.19172,  308.804413,   -20.2936367  ]
+}

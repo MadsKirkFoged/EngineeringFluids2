@@ -1,0 +1,56 @@
+{
+  "source": "M. Thol, M. Richter, E. F. May, E. W. Lemmon and R. Span, EOS-LNG: A Fundamental Equation of State for the Calculation of Thermodynamic Properties of Liquefied Natural Gases, J. Phys. Chem. Ref. Data 48 (2019) 033102, doi:10.1063/1.5093800, tables 1 and 2.",
+  "remark": [
+    "These four pairs replace those of GERG-2008. Everything else, also the equations of the components, is the same.",
+    "The betas belong to the order in which the components are named.",
+    "Each departure function is a sum of n delta^d tau^t exp(-eta (delta - epsilon)^2 - beta (delta - gamma))."
+  ],
+  "interactions": [
+    {"components": ["methane", "n-butane"], "betaT": 0.9421, "gammaT": 1.0307, "betaV": 1.035, "gammaV": 1.118, "F": 1, "departure_function": "eos-lng methane-n-butane"},
+    {"components": ["methane", "isobutane"], "betaT": 0.9405, "gammaT": 0.9917, "betaV": 1.0434, "gammaV": 1.143, "F": 1, "departure_function": "eos-lng methane-isobutane"},
+    {"components": ["methane", "n-pentane"], "betaT": 0.9082, "gammaT": 1.03884, "betaV": 1.02874, "gammaV": 1.13209, "F": 1, "departure_function": "eos-lng methane-n-pentane"},
+    {"components": ["methane", "isopentane"], "betaT": 0.886, "gammaT": 0.993, "betaV": 1.023, "gammaV": 1.076, "F": 1, "departure_function": "eos-lng methane-isopentane"}
+  ],
+  "departure_functions": [
+    {
+      "name": "eos-lng methane-n-butane",
+      "n": [0.7588, -0.4386, -0.02273, 45.05, -2.291, -62.51, 33.32, -12.14],
+      "d": [1, 2, 3, 1, 1, 1, 2, 1],
+      "t": [1.02, 0.71, 1.57, 3.41, 2.12, 3.28, 3.37, 3.40],
+      "eta": [0, 0, 0, 1.34, 1.45, 0.96, 1.33, 1.90],
+      "epsilon": [0, 0, 0, 0.59, 1.90, 0.87, 1.12, 1.43],
+      "beta": [0, 0, 0, 1.07, 1.06, 1.11, 1.20, 1.23],
+      "gamma": [0, 0, 0, 0, 0, 0, 0, 0]
+    },
+    {
+      "name": "eos-lng methane-isobutane",
+      "n": [0.9396, -0.1439, -0.1413, 35.32, -4.216, 59.17, -76.68, -41.39],
+      "d": [1, 2, 3, 1, 1, 1, 2, 1],
+      "t": [1.43, 0.30, 1.20, 3.10, 1.78, 3.36, 2.70, 3.70],
+      "eta": [0, 0, 0, 1.87, 1.05, 1.78, 1.19, 2.0],
+      "epsilon": [0, 0, 0, 1.73, 0.78, 1.75, 1.84, 1.71],
+      "beta": [0, 0, 0, 1.67, 1.76, 1.02, 1.76, 1.06],
+      "gamma": [0, 0, 0, 0, 0, 0, 0, 0]
+    },
+    {
+      "name": "eos-lng methane-n-pentane",
+      "n": [0.03711, -0.12154, 27.086, -13.614, -14.45, -0.46867],
+      "d": [2, 3, 1, 1, 1, 2],
+      "t": [1.54, 0.95, 0.47, 0.9, 0.22, 2.65],
+      "eta": [0, 0, 0.6, 0.43, 0.7, 1.40],
+      "epsilon": [0, 0, 0.7, 0.61, 0.7, 0.46],
+      "beta": [0, 0, 0.916, 0.87, 0.86, 2.8],
+      "gamma": [0, 0, 0.5, 0.5, 0.5, 0.5]
+    },
+    {
+      "name": "eos-lng methane-isopentane",
+      "n": [0.051, -0.1580, -67.49, -88.27, 154.9, 3.725],
+      "d": [2, 3, 1, 1, 1, 2],
+      "t": [0.2, 0.53, 1.79, 2.1, 2.0, 0.2],
+      "eta": [0, 0, 0.64, 0.39, 0.48, 1.00],
+      "epsilon": [0, 0, 0.5, 0.5, 0.5, 0.5],
+      "beta": [0, 0, 1.56, 1.33, 1.46, 2.7],
+      "gamma": [0, 0, 0, 0, 0, 0]
+    }
+  ]
+}

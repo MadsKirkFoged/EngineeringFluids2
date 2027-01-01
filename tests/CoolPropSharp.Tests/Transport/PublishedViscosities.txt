@@ -1,0 +1,318 @@
+# Viscosity in µPa·s at given conditions.
+# The columns are: fluid, temperature in K, name and value of the second input, expected value, relative tolerance.
+# The second input is Dmass in kg/m³, Dmolar in mol/m³, P in Pa or the vapour quality Q.
+
+# Arp et al., NIST Technical Note 1334 (1998)
+Helium                    3.6  P      180000           3.745              0.01
+Helium                     50  P      180000           6.376              0.01
+Helium                    400  P      180000           24.29              0.01
+
+# Assael et al., J. Phys. Chem. Ref. Data 46 (2017) 033103
+n-Undecane                550  Dmass  1e-9             8.935              0.0001
+n-Undecane                550  Dmass  10               10.702             0.0001
+n-Undecane                550  Dmass  600              188.68             0.0001
+n-Undecane                635  Dmass  325              49.077             0.0001
+
+# Avgeri et al., J. Phys. Chem. Ref. Data 43 (2014) 033103
+Benzene                   300  Dmass  1e-10            7.625              0.0001
+Benzene                   400  Dmass  1e-10            10.102             0.0001
+Benzene                   550  Dmass  1e-10            13.79              0.0001
+Benzene                   300  Dmass  875              608.52             0.0001
+Benzene                   400  Dmass  760              211.74             0.0001
+Benzene                   550  Dmass  500              60.511             0.0001
+
+# Avgeri et al., J. Phys. Chem. Ref. Data 44 (2015) 033101
+Toluene                   300  Dmass  1e-10            7.023              0.0001
+Toluene                   400  Dmass  1e-10            9.243              0.0001
+Toluene                   550  Dmass  1e-10            12.607             0.0001
+Toluene                   300  Dmass  865              566.78             0.0001
+Toluene                   400  Dmass  770              232.75             0.0001
+Toluene                   550  Dmass  550              80.267             0.0001
+
+# Balogun et al., J. Phys. Chem. Ref. Data 44 (2015) 013103
+p-Xylene                  300  Dmolar 1e-10            6.604              0.0001
+p-Xylene                  300  Dmolar 49               6.405              0.0001
+p-Xylene                  300  Dmolar 8054.8           593.272            0.0001
+p-Xylene                  300  Dmolar 8630.9           1266.337           0.0001
+p-Xylene                  400  Dmolar 1e-10            8.573              0.0001
+p-Xylene                  400  Dmolar 7199.5           239.202            0.0001
+p-Xylene                  400  Dmolar 8073.5           484.512            0.0001
+p-Xylene                  600  Dmolar 1e-10            12.777             0.0001
+p-Xylene                  600  Dmolar 7098.5           209.151            0.0001
+
+# Cao et al., J. Phys. Chem. Ref. Data 45 (2016) 013103
+m-Xylene                  300  Dmolar 1e-10            6.637              0.0001
+m-Xylene                  300  Dmolar 40               6.564              0.0001
+m-Xylene                  300  Dmolar 8084.9           569.68             0.0001
+m-Xylene                  300  Dmolar 8942.1           1898.841           0.0001
+m-Xylene                  400  Dmolar 1e-10            8.616              0.0001
+m-Xylene                  400  Dmolar 40               8.585              0.0001
+m-Xylene                  400  Dmolar 7228.2           238.785            0.0001
+m-Xylene                  400  Dmolar 8473.4           718.95             0.0001
+m-Xylene                  600  Dmolar 1e-10            12.841             0.0001
+m-Xylene                  600  Dmolar 40               12.936             0.0001
+m-Xylene                  600  Dmolar 7659.1           299.164            0.0001
+
+# Cao et al., J. Phys. Chem. Ref. Data 45 (2016) 023102
+o-Xylene                  300  Dmolar 1e-10            6.67               0.0001
+o-Xylene                  300  Dmolar 40               6.598              0.0001
+o-Xylene                  300  Dmolar 8236.9           738.286            0.0001
+o-Xylene                  300  Dmolar 8784.5           1645.436           0.0001
+o-Xylene                  400  Dmolar 1e-10            8.658              0.0001
+o-Xylene                  400  Dmolar 40               8.634              0.0001
+o-Xylene                  400  Dmolar 7406             279.954            0.0001
+o-Xylene                  400  Dmolar 8229.1           595.652            0.0001
+o-Xylene                  600  Dmolar 1e-10            12.904             0.0001
+o-Xylene                  600  Dmolar 40               13.018             0.0001
+o-Xylene                  600  Dmolar 7240.8           253.53             0.0001
+
+# Friend et al., J. Phys. Chem. Ref. Data 20 (1991) 275
+Ethane                    100  Dmolar 21330            878.6              0.01
+Ethane                    430  Dmolar 12780            58.7               0.01
+Ethane                    500  Dmolar 11210            48.34              0.01
+
+# Huber and Assael, Int. J. Refrigeration 71 (2016) 39
+R1234yf                   300  Dmolar 1e-9             11.579             0.0001
+R1234yf                   300  Dmolar 44               11.549             0.0001
+R1234yf                   300  Dmolar 10522            217.97             0.0001
+R1234ze(E)                300  Dmolar 1e-9             11.777             0.0001
+R1234ze(E)                300  Dmolar 44               12.041             0.0001
+R1234ze(E)                300  Dmolar 10522            217.89             0.0001
+
+# Huber and Laesecke, Ind. Eng. Chem. Res. 45 (2006) 4447
+R125                      300  Dmolar 10596.9998       177.37             0.001
+R125                      400  Dmolar 30.631           17.07              0.001
+
+# Huber et al., Energy & Fuels 18 (2004) 968
+n-Dodecane                300  Dmolar 4411.5           1484.8             0.001
+n-Dodecane                500  Dmolar 3444.7           183.76             0.001
+
+# Huber et al., Fluid Phase Equilib. 224 (2004) 263
+n-Octane                  300  Dmolar 6177.2           553.6              0.001
+n-Nonane                  300  Dmolar 5619.1           709.53             0.001
+n-Decane                  300  Dmolar 5150.4           926.44             0.001
+
+# Huber et al., Int. J. Thermophys. 45 (2024) 146
+Nitrogen                   90  Dmass  1e-9             6.07115583         1e-8
+Nitrogen                   90  Dmass  756              108.42550781       1e-8
+Nitrogen                  300  Dmass  1e-9             17.8344607         1e-8
+Nitrogen                  300  Dmass  28               18.23478803        1e-8
+Nitrogen                  300  Dmass  560              50.59605975        1e-8
+Nitrogen              126.192  Dmass  265              15.63748237        1e-8
+Nitrogen              126.212  Dmass  333              19.47649175        1e-8
+Nitrogen              126.952  Dmass  300              17.53283399        1e-8
+
+# Huber et al., J. Phys. Chem. Ref. Data 38 (2009) 101
+Water                  298.15  Dmass  998              889.7351           1e-7
+Water                  298.15  Dmass  1200             1437.649467        1e-7
+Water                  373.15  Dmass  1000             307.883622         1e-7
+Water                  433.15  Dmass  1                14.538324          1e-7
+Water                  433.15  Dmass  1000             217.685358         1e-7
+Water                  873.15  Dmass  1                32.619287          1e-7
+Water                  873.15  Dmass  100              35.802262          1e-7
+Water                  873.15  Dmass  600              77.430195          1e-7
+Water                 1173.15  Dmass  1                44.217245          1e-7
+Water                 1173.15  Dmass  100              47.640433          1e-7
+Water                 1173.15  Dmass  400              64.154608          1e-7
+Water                  647.35  Dmass  122              25.520677          1e-7
+Water                  647.35  Dmass  222              31.337589          1e-7
+Water                  647.35  Dmass  272              36.228143          1e-7
+Water                  647.35  Dmass  322              42.961579          1e-7
+Water                  647.35  Dmass  372              45.688204          1e-7
+Water                  647.35  Dmass  422              49.436256          1e-7
+
+# IAPWS R17-20, table 4
+HeavyWater            644.101  Dmass  145              26.640959          1e-6
+HeavyWater            644.101  Dmass  245              32.119967          1e-6
+HeavyWater            644.101  Dmass  295              36.828275          1e-6
+HeavyWater            644.101  Dmass  345              43.225017          1e-6
+HeavyWater            644.101  Dmass  395              47.19353           1e-6
+HeavyWater            644.101  Dmass  445              50.24164           1e-6
+
+# Laesecke and Muzny, J. Phys. Chem. Ref. Data 46 (2017) 013107
+CarbonDioxide             100  Dmass  1e-5             5.3757             0.0001
+CarbonDioxide            2000  Dmass  1e-5             66.079             0.0001
+CarbonDioxide           10000  Dmass  1e-5             176.2              0.0001
+CarbonDioxide             220  Dmass  3                11.104             0.0001
+CarbonDioxide             225  Dmass  1150             222.18             0.0001
+CarbonDioxide             300  Dmass  65               15.563             0.0001
+CarbonDioxide             300  Dmass  1400             505.94             0.0001
+CarbonDioxide             700  Dmass  100              33.112             0.0001
+CarbonDioxide             700  Dmass  1200             229.8              0.0001
+
+# Lemmon and Jacobsen, Int. J. Thermophys. 25 (2004) 21
+Argon                     100  Dmolar 1e-14            8.1894             0.001
+Argon                     300  Dmolar 1e-14            22.7241            0.001
+Argon                     100  Dmolar 33000            184.232            0.001
+Argon                     200  Dmolar 10000            25.5662            0.001
+Argon                     300  Dmolar 5000             26.3706            0.001
+Argon                  150.69  Dmolar 13400            27.6101            0.001
+Oxygen                    100  Dmolar 1e-14            7.70243            0.001
+Oxygen                    300  Dmolar 1e-14            20.6307            0.001
+Oxygen                    100  Dmolar 35000            172.136            0.001
+Oxygen                    200  Dmolar 10000            22.4445            0.001
+Oxygen                    300  Dmolar 5000             23.7577            0.001
+Oxygen                  154.6  Dmolar 13600            24.7898            0.001
+Air                       100  Dmolar 1e-14            7.09559            0.001
+Air                       300  Dmolar 1e-14            18.523             0.001
+Air                       100  Dmolar 28000            107.923            0.001
+Air                       200  Dmolar 10000            21.1392            0.001
+Air                       300  Dmolar 5000             21.3241            0.001
+Air                    132.64  Dmolar 10400            17.7623            0.001
+
+# Meng et al., J. Chem. Eng. Data 57 (2012) 988
+DimethylEther         253.146  Dmass  734.28           204.44             0.003
+DimethylEther         373.132  Dmass  613.78           99.91              0.003
+
+# Meng et al., J. Phys. Chem. Ref. Data 46 (2017) 013101
+EthylBenzene              300  Dmolar 8109.3           616.814            0.0001
+EthylBenzene              400  Dmolar 7248.1           250.283            0.0001
+EthylBenzene              600  Dmolar 6483.1           155.94             0.0001
+
+# Michailidou et al., J. Phys. Chem. Ref. Data 42 (2013) 033104
+n-Hexane                  250  Dmass  1e-14            5.2584             0.001
+n-Hexane                  400  Dmass  1e-14            8.4149             0.001
+n-Hexane                  550  Dmass  1e-14            11.442             0.001
+n-Hexane                  250  Dmass  700              528.2              0.001
+n-Hexane                  400  Dmass  600              177.62             0.001
+n-Hexane                  550  Dmass  500              95.002             0.001
+
+# Michailidou et al., J. Phys. Chem. Ref. Data 43 (2014) 023103
+n-Heptane                 250  Dmass  1e-14            4.9717             0.001
+n-Heptane                 400  Dmass  1e-14            7.8361             0.001
+n-Heptane                 550  Dmass  1e-14            10.7394            0.001
+n-Heptane                 250  Dmass  720              725.69             0.001
+n-Heptane                 400  Dmass  600              175.94             0.001
+n-Heptane                 550  Dmass  500              95.105             0.001
+
+# Monogenidou et al., J. Phys. Chem. Ref. Data 47 (2018) 023102
+Ammonia                   300  Dmass  1e-9             10.1812            1e-5
+Ammonia                   300  Dmass  8                9.9219             1e-5
+Ammonia                   300  Dmass  609              133.3937           1e-5
+
+# Perkins et al., J. Chem. Eng. Data 61 (2016) 3286
+R245fa                    250  Dmass  1e-9             8.6291             0.0001
+R245fa                    250  Dmass  1500             1085.562           0.0001
+R245fa                    430  Dmass  1e-9             14.63              0.0001
+R245fa                    430  Dmass  530              30.632             0.0001
+
+# Polychroniadou et al., Int. J. Thermophys. 43 (2022) 6
+Krypton                   200  Dmolar 1e-6             17.33865170451214  1e-9
+Krypton                   200  Dmolar 13020            56.4476422453026   1e-9
+Krypton                298.15  Dmolar 1e-6             25.306200000810886 1e-9
+Krypton                   400  Dmolar 1e-6             32.795558620965195 1e-9
+Krypton                   400  Dmolar 13020            64.8014771396677   1e-9
+
+# Quinones-Cisneros et al., J. Chem. Eng. Data 57 (2012) 3014
+HydrogenSulfide           200  P      100000000        460.287            0.001
+HydrogenSulfide           200  P      25170.2          8.02322            0.001
+HydrogenSulfide       596.961  P      100000000        69.4741            0.001
+HydrogenSulfide       596.961  P      100000           23.8654            0.001
+
+# Quinones-Cisneros et al., J. Phys. Chem. Ref. Data 41 (2012) 023102
+SulfurHexafluoride        300  Dmass  1e-14            15.2887            0.0001
+SulfurHexafluoride        300  Dmass  5.92             15.3043            0.0001
+SulfurHexafluoride        300  Dmass  1345.1           117.417            0.0001
+SulfurHexafluoride        400  Dmass  1e-14            19.6796            0.0001
+SulfurHexafluoride        400  Dmass  278.47           24.4272            0.0001
+SulfurHexafluoride        400  Dmass  1123.8           84.7835            0.0001
+
+# Shan et al., ASHRAE Transactions 106 (2000) 757
+R23                       180  Dmolar 21097            353.88             0.0001
+R23                       420  Dmolar 7564             39.459             0.0001
+R23                       370  Dmolar 32.62            18.213             0.0001
+
+# Sotiriadou et al., Int. J. Thermophys. 45 (2024) 123
+Tetrahydrofuran           300  Dmass  1e-10            8.3705             1e-5
+Tetrahydrofuran           300  Dmass  900              589.3956           1e-5
+
+# Sotiriadou et al., Int. J. Thermophys. 45 (2024) 87
+Ethylene                  283  Dmass  1e-9             9.753447           1e-5
+Ethylene                  283  Dmass  300              30.934701          1e-5
+Ethylene                  283  Dmass  550              126.954762         1e-5
+
+# Sotiriadou et al., Int. J. Thermophys. 47 (2025) 18
+Methane                   300  Dmass  1e-9             11.123             1e-5
+Methane                   300  Dmass  3.2              11.1891            1e-5
+Methane                   300  Dmass  75               13.713             1e-5
+
+# Tanaka and Sotani, Int. J. Thermophys. 17 (1996) 293
+R123                      265  Dmass  1545.8           627.1              0.001
+R123                      265  Dmass  1.614            9.534              0.001
+R123                      415  Dmass  1079.4           121.3              0.001
+R123                      415  Dmass  118.9            15.82              0.001
+
+# Tariq et al., J. Phys. Chem. Ref. Data 43 (2014) 033101
+CycloHexane               300  Dmolar 1e-10            7.058              0.0001
+CycloHexane               300  Dmolar 43               6.977              0.0001
+CycloHexane               300  Dmolar 9175.6           863.66             0.0001
+CycloHexane               300  Dmolar 9950.8           2850.18            0.0001
+CycloHexane               500  Dmolar 1e-10            11.189             0.0001
+CycloHexane               500  Dmolar 6021.3           94.842             0.0001
+CycloHexane               500  Dmolar 8591.5           380.04             0.0001
+CycloHexane               700  Dmolar 1e-10            15.093             0.0001
+CycloHexane               700  Dmolar 7476.5           176.749            0.0001
+
+# Tsolakidou et al., J. Phys. Chem. Ref. Data 46 (2017) 023103
+R161                      250  Dmass  1e-9             8.28               0.0001
+R161                      250  Dmass  1                8.255              0.0001
+R161                      250  Dmass  850              308.22             0.0001
+R161                      375  Dmass  1e-9             12.171             0.0001
+R161                      375  Dmass  229              20.859             0.0001
+
+# Velliadou et al., Int. J. Thermophys. 42 (2021) 74
+Xenon                     300  Dmass  1e-9             23.1561            0.0001
+Xenon                     300  Dmass  6                23.3186            0.0001
+Xenon                     300  Dmass  2500             206.449            0.0001
+
+# Velliadou et al., Int. J. Thermophys. 43 (2022) 129
+R32                       300  Dmass  1e-9             12.617             1e-5
+R32                       300  Dmass  10               12.6333            1e-5
+R32                       300  Dmass  1100             173.431            1e-5
+
+# Velliadou et al., Int. J. Thermophys. 43 (2022) 42
+PropyleneGlycol           350  Dmass  1e-9             9.051368           1e-5
+PropyleneGlycol           350  Dmass  0.02             9.058162           1e-5
+PropyleneGlycol           350  Dmass  1000             5135.986461        1e-5
+
+# Vogel et al., J. Phys. Chem. Ref. Data 27 (1998) 947
+n-Propane                  90  Dmolar 16520            7388               0.001
+n-Propane                 150  Dmolar 15140            656.9              0.005
+n-Propane                 600  Dmolar 10030            73.92              0.005
+n-Propane                 280  Dmolar 11780            117.4              0.001
+
+# Wen et al., J. Chem. Eng. Data 62 (2017) 3603
+Novec649                  250  Dmass  1e-9             8.09               0.0006
+Novec649                  250  Dmass  1809.77          2377.5             0.0001
+Novec649                  300  Dmass  3.89             10.85              0.0006
+Novec649                  300  Dmass  1701.48          1059.7             0.0001
+Novec649                  350  Dmass  1595.99          587.87             0.0001
+
+# Xiang et al., J. Phys. Chem. Ref. Data 35 (2006) 1597
+Methanol                  300  Dmass  0.12955          9.696              0.001
+Methanol                  300  Dmass  788.41           542.2              0.001
+Methanol                  630  Dmass  0.061183         20.81              0.001
+Methanol                  630  Dmass  888.5            240.5              0.1
+
+# Not published: values of the program REFPROP of NIST
+R134a                     185  Q      0                1269.8376398294414 0.001
+R134a                     185  Q      1                7.4290821400170869 0.001
+R134a                     360  Q      0                78.146319978982133 0.001
+R134a                     360  Q      1                17.140264998576107 0.001
+Ethanol                   300  Q      0                1043.9017679191723 0.001
+Ethanol                   300  Q      1                8.8293820936046416 0.001
+Ethanol                   500  Q      0                60.979347125450671 0.001
+Ethanol                   500  Q      1                17.229157141572511 0.001
+n-Butane                  150  Q      0                1369.7657668       0.0001
+n-Butane                  400  Q      1                12.027464524762453 0.0001
+IsoButane                 120  Q      0                6055.8450757844271 0.0001
+IsoButane                 400  Q      1                14.761041187617117 0.0002
+R134a                     175  Q      0                1755.8494524138289 0.0001
+R134a                     360  Q      1                17.140264998576107 0.0001
+
+# Not published: recorded from the original CoolProp 8.1.0
+R14                       150  Dmass  1500             183.50892653027    1e-6
+R14                       300  Dmass  10               17.43725259137     1e-6
+Hydrogen                   35  Dmass  100              54.7889            0.001
+R143a                   242.1  Q      0                187.5378           0.0001
+R236FA                278.649  Q      0                367.8328           0.0001

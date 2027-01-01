@@ -1,0 +1,23 @@
+# Build output
+bin/
+obj/
+
+# Results of test runs. tools/Run-LongTest.ps1 writes test-runs.
+TestResults/
+test-runs/
+*.trx
+*.coverage
+coverage*.xml
+
+# Settings of editors that belong to one user
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.DotSettings.user
+.claude/settings.local.json
+
+# Files of the operating system
+Thumbs.db
+.DS_Store

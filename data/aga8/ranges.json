@@ -1,0 +1,147 @@
+{
+  "source": [
+    "E. W. Lemmon, Better Defining the Uncertainties for the AGA 8 Equation, PRCI catalog no. PR-381-12604-R01 (2013), a report of NIST that is not subject to copyright, https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=914487",
+    "Figure 1 (uncertainties), table 1 (the normal range of AGA 8 of 1992), table 3 (up to 10 MPa) and table 4 (up to 2 MPa).",
+    "C. Hagenvik and D. Maeland, Uncertainty in gas density originating from equation of state, Global Flow Measurement Workshop (2023), table 2: the pipeline and intermediate quality ranges of AGA 8 of 2017. There the limits of carbon monoxide stand in a second row named CO2.",
+    "C. Mills and N. Glen, 30th International North Sea Flow Measurement Workshop (2012): 263 K to 338 K and up to 12 MPa for the same pipeline gases in ISO 12213. No temperatures were found for the intermediate quality, so it has those of figure 1."
+  ],
+  "remark": "Temperatures are in K, pressures in MPa, amounts in mol %. A limit for several components is one for their sum.",
+  "uncertainties": [
+    {"percent": 0.1, "minimum_temperature": 265.15, "maximum_temperature": 335.15, "maximum_pressure": 12},
+    {"percent": 0.3, "minimum_temperature": 213.15, "maximum_temperature": 393.15, "maximum_pressure": 17},
+    {"percent": 0.5, "minimum_temperature": 143.15, "maximum_temperature": 473.15, "maximum_pressure": 70},
+    {"percent": 1.0, "minimum_temperature": 143.15, "maximum_temperature": 473.15, "maximum_pressure": 140}
+  ],
+  "ranges": [
+    {
+      "name": "Normal",
+      "minimum_temperature": 265.15, "maximum_temperature": 335.15, "maximum_pressure": 12,
+      "limits": [
+        {"components": ["methane"], "minimum": 45, "maximum": 100},
+        {"components": ["nitrogen"], "maximum": 50},
+        {"components": ["carbondioxide"], "maximum": 30},
+        {"components": ["ethane"], "maximum": 10},
+        {"components": ["propane"], "maximum": 4},
+        {"components": ["isobutane", "n-butane"], "maximum": 1},
+        {"components": ["isopentane", "n-pentane"], "maximum": 0.3},
+        {"components": ["n-hexane", "n-heptane", "n-octane", "n-nonane", "n-decane"], "maximum": 0.2},
+        {"components": ["helium"], "maximum": 0.2},
+        {"components": ["hydrogen"], "maximum": 10},
+        {"components": ["carbonmonoxide"], "maximum": 3},
+        {"components": ["argon"], "maximum": 0},
+        {"components": ["oxygen"], "maximum": 0},
+        {"components": ["water"], "maximum": 0.05},
+        {"components": ["hydrogensulfide"], "maximum": 0.02}
+      ],
+      "carbondioxide_limits": []
+    },
+    {
+      "name": "PipelineQuality",
+      "minimum_temperature": 263.15, "maximum_temperature": 338.15, "maximum_pressure": 12,
+      "limits": [
+        {"components": ["methane"], "minimum": 70, "maximum": 100},
+        {"components": ["nitrogen"], "maximum": 20},
+        {"components": ["carbondioxide"], "maximum": 20},
+        {"components": ["ethane"], "maximum": 10},
+        {"components": ["propane"], "maximum": 3.5},
+        {"components": ["isobutane", "n-butane"], "maximum": 1.5},
+        {"components": ["isopentane", "n-pentane"], "maximum": 0.5},
+        {"components": ["n-hexane"], "maximum": 0.1},
+        {"components": ["n-heptane"], "maximum": 0.05},
+        {"components": ["n-octane", "n-nonane", "n-decane"], "maximum": 0.05},
+        {"components": ["hydrogen"], "maximum": 10},
+        {"components": ["oxygen"], "maximum": 0.02},
+        {"components": ["carbonmonoxide"], "maximum": 3},
+        {"components": ["water"], "maximum": 0.015},
+        {"components": ["hydrogensulfide"], "maximum": 0.02},
+        {"components": ["helium"], "maximum": 0.5},
+        {"components": ["argon"], "maximum": 0.02}
+      ],
+      "carbondioxide_limits": []
+    },
+    {
+      "name": "IntermediateQuality",
+      "minimum_temperature": 143.15, "maximum_temperature": 473.15, "maximum_pressure": 140,
+      "limits": [
+        {"components": ["methane"], "minimum": 30, "maximum": 100},
+        {"components": ["nitrogen"], "maximum": 55},
+        {"components": ["carbondioxide"], "maximum": 30},
+        {"components": ["ethane"], "maximum": 25},
+        {"components": ["propane"], "maximum": 14},
+        {"components": ["isobutane", "n-butane"], "maximum": 6},
+        {"components": ["isopentane", "n-pentane"], "maximum": 0.5},
+        {"components": ["n-hexane"], "maximum": 0.2},
+        {"components": ["n-heptane"], "maximum": 0.1},
+        {"components": ["n-octane", "n-nonane", "n-decane"], "maximum": 0.05},
+        {"components": ["hydrogen"], "maximum": 40},
+        {"components": ["oxygen"], "maximum": 2},
+        {"components": ["carbonmonoxide"], "maximum": 13},
+        {"components": ["water"], "maximum": 0.02},
+        {"components": ["hydrogensulfide"], "maximum": 27},
+        {"components": ["helium"], "maximum": 0.5},
+        {"components": ["argon"], "maximum": 0.05}
+      ],
+      "carbondioxide_limits": []
+    },
+    {
+      "name": "VerifiedUpTo10Megapascal",
+      "minimum_temperature": 270, "maximum_temperature": 350, "maximum_pressure": 10,
+      "limits": [
+        {"components": ["nitrogen"], "maximum": 50},
+        {"components": ["carbondioxide"], "maximum": 30},
+        {"components": ["ethane"], "maximum": 10},
+        {"components": ["propane"], "maximum": 4},
+        {"components": ["isobutane"], "maximum": 0.4},
+        {"components": ["n-butane"], "maximum": 0.6},
+        {"components": ["isopentane", "n-pentane"], "maximum": 0.3},
+        {"components": ["n-hexane"], "maximum": 0.12},
+        {"components": ["n-heptane"], "maximum": 0.04},
+        {"components": ["n-octane"], "maximum": 0.03},
+        {"components": ["n-nonane"], "maximum": 0.03},
+        {"components": ["n-decane"], "maximum": 0.03},
+        {"components": ["n-hexane", "n-heptane", "n-octane", "n-nonane", "n-decane"], "maximum": 0.15},
+        {"components": ["n-heptane", "n-octane", "n-nonane", "n-decane"], "maximum": 0.04},
+        {"components": ["helium"], "maximum": 0.4},
+        {"components": ["hydrogen"], "maximum": 10},
+        {"components": ["carbonmonoxide"], "maximum": 10},
+        {"components": ["argon"], "maximum": 0.2},
+        {"components": ["oxygen"], "maximum": 0.2},
+        {"components": ["water"], "maximum": 0.05},
+        {"components": ["hydrogensulfide"], "maximum": 0.1}
+      ],
+      "carbondioxide_limits": [
+        {"component": "nitrogen", "above": 7, "maximum": 20},
+        {"component": "nitrogen", "above": 15, "maximum": 10},
+        {"component": "propane", "above": 1, "maximum": 7},
+        {"component": "propane", "above": 2, "maximum": 5},
+        {"component": "isobutane", "above": 0.1, "maximum": 10},
+        {"component": "n-butane", "above": 0.3, "maximum": 10}
+      ]
+    },
+    {
+      "name": "VerifiedUpTo2Megapascal",
+      "minimum_temperature": 270, "maximum_temperature": 350, "maximum_pressure": 2,
+      "limits": [
+        {"components": ["nitrogen"], "maximum": 50},
+        {"components": ["carbondioxide"], "maximum": 80},
+        {"components": ["ethane"], "maximum": 25},
+        {"components": ["propane"], "maximum": 6},
+        {"components": ["isobutane"], "maximum": 1.5},
+        {"components": ["n-butane"], "maximum": 6},
+        {"components": ["isopentane", "n-pentane"], "maximum": 2},
+        {"components": ["n-hexane"], "maximum": 0.2},
+        {"components": ["n-heptane"], "maximum": 0.2},
+        {"components": ["n-octane"], "maximum": 0.2},
+        {"components": ["n-nonane"], "maximum": 0.2},
+        {"components": ["n-decane"], "maximum": 0.2},
+        {"components": ["helium"], "maximum": 5},
+        {"components": ["carbonmonoxide"], "maximum": 10},
+        {"components": ["argon"], "maximum": 3},
+        {"components": ["oxygen"], "maximum": 1},
+        {"components": ["water"], "maximum": 1.4},
+        {"components": ["hydrogensulfide"], "maximum": 4}
+      ],
+      "carbondioxide_limits": []
+    }
+  ]
+}

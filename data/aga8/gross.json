@@ -1,0 +1,65 @@
+{
+  "source": [
+    "The GROSS equation of AGA Report No. 8, Part 1, Thermodynamic Properties of Natural Gas and Related Gases, 3rd edition (2017).",
+    "All numbers were read from the programs of NIST, https://github.com/usnistgov/AGA8, AGA8CODE/C/Gross.cpp, and a second time from AGA8CODE/FORTRAN/GROSS.FOR. Both agree."
+  ],
+  "remark": [
+    "Second virial coefficients are in L/mol, third ones in L^2/mol^2, temperatures in K, heating values in kJ/mol.",
+    "Each row holds the factors of 1, T and T^2. The three rows of the equivalent hydrocarbon are multiplied by 1, H and H^2, where H is its molar gross heating value at 25 C."
+  ],
+  "gas_constant": 8.31451,
+  "hydrocarbon_second": [
+    [-0.425468, 0.002865, -4.62073E-6],
+    [0.000877118, -5.56281E-6, 8.8151E-9],
+    [-8.24747E-7, 4.31436E-9, -6.08319E-12]
+  ],
+  "hydrocarbon_third": [
+    [-0.302488, 0.00195861, -3.16302E-6],
+    [0.000646422, -4.22876E-6, 6.88157E-9],
+    [-3.32805E-7, 2.2316E-9, -3.67713E-12]
+  ],
+  "nitrogen_second": [-0.1446, 0.00074091, -9.1195E-7],
+  "nitrogen_carbondioxide_second": [-0.339693, 0.00161176, -2.04429E-6],
+  "carbondioxide_second": [-0.86834, 0.0040376, -5.1657E-6],
+  "nitrogen_third": [0.0078498, -3.9895E-5, 6.1187E-8],
+  "nitrogen_nitrogen_carbondioxide_third": [0.00552066, -1.68609E-5, 1.57169E-8],
+  "nitrogen_carbondioxide_carbondioxide_third": [0.00358783, 8.06674E-6, -3.25798E-8],
+  "carbondioxide_third": [0.0020513, 3.4888E-5, -8.3703E-8],
+  "reference_ratios": {
+    "source": "The same programs: how the molar mass of the equivalent hydrocarbon depends on its heating value, and how the heating value depends on the temperature of combustion.",
+    "molar_mass_offset": -2.709328, "molar_mass_per_heating_value": 0.021062199, "heating_value_per_temperature": 0.0001027,
+    "molar_mass_of_air": 28.9625, "air_second": [-0.12527, 0.000591, -6.62E-7],
+    "molar_mass_of_nitrogen": 28.0135, "molar_mass_of_carbondioxide": 44.01
+  },
+  "range": {
+    "source": "C. Mills and N. Glen, 30th International North Sea Flow Measurement Workshop (2012): the limits of ISO 12213 for pipeline gas. AGA 8 of 2017 calls nearly the same compositions pipeline quality. Fractions in mol %, heating value in MJ/m^3.",
+    "minimum_temperature": 263.15, "maximum_temperature": 338.15, "maximum_pressure": 12,
+    "minimum_heating_value": 30, "maximum_heating_value": 45,
+    "minimum_relative_density": 0.55, "maximum_relative_density": 0.80,
+    "maximum_nitrogen": 20, "maximum_carbondioxide": 20
+  },
+  "heating_values_source": "AGA Report No. 5 (2009), at 25 C, as in the programs of NIST.",
+  "heating_values": [
+    {"name": "methane", "value": 890.63},
+    {"name": "nitrogen", "value": 0},
+    {"name": "carbondioxide", "value": 0},
+    {"name": "ethane", "value": 1560.69},
+    {"name": "propane", "value": 2219.17},
+    {"name": "isobutane", "value": 2868.2},
+    {"name": "n-butane", "value": 2877.4},
+    {"name": "isopentane", "value": 3528.83},
+    {"name": "n-pentane", "value": 3535.77},
+    {"name": "n-hexane", "value": 4194.95},
+    {"name": "n-heptane", "value": 4853.43},
+    {"name": "n-octane", "value": 5511.8},
+    {"name": "n-nonane", "value": 6171.15},
+    {"name": "n-decane", "value": 6829.77},
+    {"name": "hydrogen", "value": 285.83},
+    {"name": "oxygen", "value": 0},
+    {"name": "carbonmonoxide", "value": 282.98},
+    {"name": "water", "value": 44.016},
+    {"name": "hydrogensulfide", "value": 562.01},
+    {"name": "helium", "value": 0},
+    {"name": "argon", "value": 0}
+  ]
+}

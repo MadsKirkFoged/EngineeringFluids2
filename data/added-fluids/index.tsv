@@ -1,0 +1,13 @@
+# Names of the fluids in this folder. Generated from the JSON files; not part of the original CoolProp.
+# Columns, separated by tabs: file name, name, CAS number, aliases.
+1-Hexene	1-Hexene	592-41-6	1Hexene	1-hexene	1HEXENE
+22Dimethylbutane	22Dimethylbutane	75-83-2	2,2-Dimethylbutane	2,2-dimethylbutane	Neohexane	neohexane
+23Dimethylbutane	23Dimethylbutane	79-29-8	2,3-Dimethylbutane	2,3-dimethylbutane
+3-Methylpentane	3-Methylpentane	96-14-0	3-methylpentane	3METHYLPENTANE
+CarbonDioxide-2026	CarbonDioxide-2026	124-38-9-2026	CO2-2026	R744-2026
+Diethanolamine	Diethanolamine	111-42-2	DEA	diethanolamine
+Methyldiethanolamine	Methyldiethanolamine	105-59-9	MDEA	N-Methyldiethanolamine	methyldiethanolamine
+Monoethanolamine	Monoethanolamine	141-43-5	MEA	monoethanolamine	Ethanolamine	ethanolamine
+n-Docosane	n-Docosane	629-97-0	nDocosane	Docosane	docosane	DOCOSANE	n-C22H46
+n-Hexadecane	n-Hexadecane	544-76-3	nHexadecane	Hexadecane	hexadecane	HEXADECANE	n-C16H34
+NitrogenTrifluoride	NitrogenTrifluoride	7783-54-2	NF3	nitrogentrifluoride

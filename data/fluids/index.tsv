@@ -1,0 +1,139 @@
+# Names of the fluids in this folder. Generated from the JSON files; not part of the original CoolProp.
+# Columns, separated by tabs: file name, name, CAS number, aliases.
+1-Butene	1-Butene	106-98-9	1Butene	1BUTENE	1-BUTENE	Butene
+Acetone	Acetone	67-64-1	acetone	ACETONE
+Air	Air	AIR.PPF	air	AIR	R729
+Ammonia	Ammonia	7664-41-7	NH3	ammonia	R717	AMMONIA
+Argon	Argon	7440-37-1	argon	ARGON	R740	Ar
+Benzene	Benzene	71-43-2	benzene	BENZENE
+CarbonDioxide	CarbonDioxide	124-38-9	R744	co2	CO2	carbondioxide	CARBONDIOXIDE
+CarbonMonoxide	CarbonMonoxide	630-08-0	CO	CARBONMONOXIDE
+CarbonylSulfide	CarbonylSulfide	463-58-1	COS	CARBONYLSULFIDE
+Chlorine	Chlorine	7782-50-5	Cl2	CHLORINE
+cis-2-Butene	cis-2-Butene	590-18-1	Cis-2-Butene	CIS-2-BUTENE	C2BUTENE
+CycloHexane	CycloHexane	110-82-7	Cyclohexane	CYCLOHEXANE	CYCLOHEX
+Cyclopentane	Cyclopentane	287-92-3	CycloPentane	cyclopentane	CYCLOPENTANE	CYCLOPEN
+CycloPropane	CycloPropane	75-19-4	cyclopropane	Cyclopropane	CYCLOPROPANE	CYCLOPRO
+D4	D4	556-67-2	Octamethylcyclotetrasiloxane	OCTAMETHYLCYCLOTETRASILOXANE
+D5	D5	541-02-6	Decamethylcyclopentasiloxane	DECAMETHYLCYCLOPENTASILOXANE
+D6	D6	540-97-6	Dodecamethylcyclohexasiloxane	DODECAMETHYLCYCLOHEXASILOXANE
+Deuterium	Deuterium	7782-39-0	deuterium	DEUTERIUM	D2
+Dichloroethane	Dichloroethane	107-06-2	DICHLOROETHANE	1,2-dichloroethane	1,2-DICHLOROETHANE
+DiethylEther	DiethylEther	60-29-7	DEE	DiethylEther
+DimethylCarbonate	DimethylCarbonate	616-38-6	DMC	dimethylcarbonate	DIMETHYLCARBONATE
+DimethylEther	DimethylEther	115-10-6	DIMETHYLETHER	DME	RE170
+Ethane	Ethane	74-84-0	ethane	ETHANE	R170	n-C2H6	C2H6
+Ethanol	Ethanol	64-17-5	C2H6O	ethanol	ETHANOL
+EthylBenzene	EthylBenzene	100-41-4	ethylbenzene	ETHYLBENZENE	EBENZENE
+Ethylene	Ethylene	74-85-1	ethylene	ETHYLENE	R1150
+EthyleneOxide	EthyleneOxide	75-21-8	ETHYLENEOXIDE
+Fluorine	Fluorine	7782-41-4	fluorine	FLUORINE
+HeavyWater	HeavyWater	7789-20-0	D2O	HEAVYWATER
+Helium	Helium	7440-59-7	helium	HELIUM	He	R704
+HFE143m	HFE143m	421-14-7	HFE-143m	HFE143M	HFE-143M	RE143A	RE143a
+Hydrogen	Hydrogen	1333-74-0	hydrogen	HYDROGEN	H2	R702
+HydrogenChloride	HydrogenChloride	7647-01-0	HydrogenChloride	HYDROGENCHLORIDE	HCl	HCL
+HydrogenSulfide	HydrogenSulfide	7783-06-4	H2S	HYDROGENSULFIDE
+IsoButane	IsoButane	75-28-5	isobutane	Isobutane	ISOBUTANE	R600A	R600a	ISOBUTAN
+IsoButene	IsoButene	115-11-7	Isobutene	ISOBUTENE	IBUTENE
+Isohexane	Isohexane	107-83-5	ihexane	ISOHEXANE
+Isopentane	Isopentane	78-78-4	ipentane	R601a	ISOPENTANE	IPENTANE
+Krypton	Krypton	7439-90-9	krypton	KRYPTON
+m-Xylene	m-Xylene	108-38-3	mXylene	m-xylene	M-XYLENE	MC8H10
+MD2M	MD2M	141-62-8	Decamethyltetrasiloxane	DECAMETHYLTETRASILOXANE
+MD3M	MD3M	141-63-9	Dodecamethylpentasiloxane	DODECAMETHYLPENTASILOXANE
+MD4M	MD4M	107-52-8	Tetradecamethylhexasiloxane	TETRADECAMETHYLHEXASILOXANE
+MDM	MDM	107-51-7	Octamethyltrisiloxane	OCTAMETHYLTRISILOXANE
+Methane	Methane	74-82-8	CH4	methane	METHANE	R50	n-C1H4
+Methanol	Methanol	67-56-1	methanol	METHANOL
+MethylLinoleate	MethylLinoleate	112-63-0	METHYLLINOLEATE	MLINOLEA
+MethylLinolenate	MethylLinolenate	301-00-8	METHYLLINOLENATE	MLINOLEN
+MethylOleate	MethylOleate	112-62-9	METHYLOLEATE	MOLEATE
+MethylPalmitate	MethylPalmitate	112-39-0	METHYLPALMITATE	MPALMITA
+MethylStearate	MethylStearate	112-61-8	METHYLSTEARATE	MSTEARAT
+MM	MM	107-46-0	Hexamethyldisiloxane	HEXAMETHYLDISILOXANE
+n-Butane	n-Butane	106-97-8	nButane	butane	Butane	BUTANE	N-BUTANE	R600	NC4H10	n-C4H10
+n-Decane	n-Decane	124-18-5	Decane	decane	DECANE	N-DECANE	NC10H22	n-C10H22
+n-Dodecane	n-Dodecane	112-40-3	nDodecane	Dodecane	DODECANE	N-DODECANE	C12	NC12H26	n-C12H26
+n-Heptane	n-Heptane	142-82-5	nHeptane	Heptane	HEPTANE	N-HEPTANE	NC7H16	n-C7H16
+n-Hexane	n-Hexane	110-54-3	nHexane	Hexane	HEXANE	N-HEXANE	NC6H14	n-C6H14
+n-Nonane	n-Nonane	111-84-2	nonane	Nonane	NONANE	N-NONANE	NC9H20	n-C9H20
+n-Octane	n-Octane	111-65-9	nOctane	Octane	OCTANE	N-OCTANE	NC8H18	n-C8H18
+n-Pentane	n-Pentane	109-66-0	nPentane	Pentane	PENTANE	N-PENTANE	R601	NC5H12	n-C5H12
+n-Perfluorobutane	n-Perfluorobutane	355-25-9	C4F10	n-Perfluorobutane
+n-Perfluorohexane	n-Perfluorohexane	355-42-0	C6F14	n-Perfluorohexane
+n-Perfluoropentane	n-Perfluoropentane	678-26-2	C5F12	n-Perfluoropentane
+n-Propane	n-Propane	74-98-6	Propane	propane	R290	C3H8	PROPANE	N-PROPANE	NC3H8	n-C3H8
+n-Undecane	n-Undecane	1120-21-4	Undecane	UNDECANE	N-UNDECANE	C11	NC11H24	n-C11H24
+Neon	Neon	7440-01-9	neon	NEON	R720
+Neopentane	Neopentane	463-82-1	neopentn	NEOPENTANE
+Nitrogen	Nitrogen	7727-37-9	nitrogen	NITROGEN	N2	R728
+NitrousOxide	NitrousOxide	10024-97-2	N2O	NITROUSOXIDE
+Novec649	Novec649	756-13-8	Novec1230	NOVEC649
+o-Xylene	o-Xylene	95-47-6	oXylene	o-xylene	O-XYLENE	OC8H10
+OrthoDeuterium	OrthoDeuterium	7782-39-0o	orthodeuterium	ORTHODEUTERIUM
+OrthoHydrogen	OrthoHydrogen	1333-74-0o	Orthohydrogen	orthohydrogen	ORTHOHYDROGEN	ORTHOHYD
+Oxygen	Oxygen	7782-44-7	oxygen	OXYGEN	O2	R732
+p-Xylene	p-Xylene	106-42-3	pXylene	p-xylene	P-XYLENE	PC8H10
+ParaDeuterium	ParaDeuterium	7782-39-0p	paradeuterium	PARADEUTERIUM
+ParaHydrogen	ParaHydrogen	1333-74-0p	Parahydrogen	parahydrogen	PARAHYDROGEN	PARAHYD
+Propylene	Propylene	115-07-1	propylene	PROPYLENE	PROPYLEN	R1270
+PropyleneGlycol	PropyleneGlycol	57-55-6	1,2-Propanediol	PROPYLENEGLYCOL	PGLYCOL	PG
+Propyne	Propyne	74-99-7	propyne	PROPYNE
+R11	R11	75-69-4
+R1123	R1123	359-11-5	R1123	Trifluoroethylene	TRIFLUOROETHYLENE	HFO1123
+R113	R113	76-13-1
+R1130(E)	R1130(E)	156-60-5	trans-1,2-dichloroethene	trans-12-dichloroethene	R1130E	R-1130(E)
+R1132(E)	R1132(E)	1630-78-0	trans-1,2-difluoroethene	R1132E	R-1132E	R-1132(E)
+R1132a	R1132a	75-38-7	R1132A	R-1132a	R-1132A	HFO-1132a	VinylideneFluoride	1,1-difluoroethene
+R114	R114	76-14-2
+R115	R115	76-15-3
+R116	R116	76-16-4
+R12	R12	75-71-8
+R1224yd(Z)	R1224YDZ	111512-60-8
+R123	R123	306-83-2
+R1233zd(E)	R1233zd(E)	102687-65-0	R-1233zd(E)	R1233zdE	R1233ZDE	TRANS-1-CHLORO-3,3,3-TRIFLUOROPROPENE
+R1234yf	R1234yf	754-12-1	R1234YF
+R1234ze(E)	R1234ze(E)	29118-24-9	R1234ZE	R1234ZEE	R1234zeE	R1234ZE(E)
+R1234ze(Z)	R1234ze(Z)	29118-25-0	R1234ZE(Z)	R1234ZEZ
+R124	R124	2837-89-0
+R1243zf	R1243zf	677-21-4	R1243ZF	R-1243zf	3,3,3-trifluoroprop-1-ene
+R125	R125	354-33-6
+R13	R13	75-72-9
+R1336mzz(E)	R1336mzz(E)	66711-86-2	(E)-1,1,1,4,4,4-HEXAFLUORO-2-BUTENE	r1336mzz(e)	R1336mzz(E)	(E)-1,1,1,4,4,4-Hexafluoro-2-butene	R1336MZZ(E)	(e)-1,1,1,4,4,4-hexafluoro-2-butene	R1336MZZE
+R1336mzz(Z)	R1336mzz(Z)	692-49-9	R1336MZZZ	R1336mzz(Z)	HFO-1336mzz-Z	cis-1,1,1,4,4,4-Hexafluoro-2-butene
+R134a	R134a	811-97-2	R134A
+R13I1	R13I1	2314-97-8	CF3I
+R14	R14	75-73-0
+R141b	R141b	1717-00-6	R141B
+R142b	R142b	75-68-3	R142B
+R143a	R143a	420-46-2	R143A
+R152A	R152A	75-37-6	R152a
+R161	R161	353-36-6	Fluoroethane	FLUOROETHANE
+R21	R21	75-43-4
+R218	R218	76-19-7
+R22	R22	75-45-6
+R227EA	R227EA	431-89-0	R227ea
+R23	R23	75-46-7
+R236EA	R236EA	431-63-0	R236ea
+R236FA	R236FA	690-39-1	R236fa
+R245ca	R245ca	679-86-7	R245CA
+R245fa	R245fa	460-73-1	R245FA
+R32	R32	75-10-5
+R365MFC	R365MFC	406-58-6	R365mfc
+R40	R40	74-87-3	MethylChloride
+R404A	R404A	R404A.PPF	R404a
+R407C	R407C	R407C.PPF	R407c
+R41	R41	593-53-3
+R410A	R410A	R410A.PPF	R410a
+R507A	R507A	R507A.PPF	R507a
+RC318	RC318	115-25-3
+SES36	SES36	SES36.ppf
+SulfurDioxide	SulfurDioxide	7446-09-5	SO2	SULFURDIOXIDE
+SulfurHexafluoride	SulfurHexafluoride	2551-62-4	SULFURHEXAFLUORIDE	SF6
+Tetrahydrofuran	Tetrahydrofuran	109-99-9	THF	Tetrahydrofuran	TETRAHYDROFURAN
+Toluene	Toluene	108-88-3	toluene	TOLUENE
+trans-2-Butene	trans-2-Butene	624-64-6	Trans-2-Butene	TRANS-2-BUTENE	T2BUTENE
+VinylChloride	VinylChloride	75-01-4	Chloroethene	VINYLCHLORIDE	VinylChloride
+Water	Water	7732-18-5	water	WATER	H2O	h2o	R718
+Xenon	Xenon	7440-63-3	Xe	xenon	XENON

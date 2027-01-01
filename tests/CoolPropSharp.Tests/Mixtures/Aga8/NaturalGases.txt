@@ -1,0 +1,72 @@
+# Pressure, cv, cp and speed of sound of natural gases from the DETAIL equation of AGA 8.
+# Source: NIST, https://github.com/usnistgov/AGA8, AGA8CODE/AGA8.XLS, sheets of natural gases. There, the methane of some gases was changed after the calculation; these are left out.
+# A line that begins with "gas" has mole percents. States follow: T/K, density/(mol/L), p/MPa, cv/(J/(mol K)), cp/(J/(mol K)), w/(m/s)
+gas 2: methane 99.69531, nitrogen 0.2016, carbondioxide 0.00937, ethane 0.07671, propane 0.00679, isobutane 0.00197, n-butane 0.00068, isopentane 0.00156, helium 0.00601
+165.933, 1, 1.1792, 26.4849, 41.4919, 309.7709
+189.559, 7, 4.4472, 41.0888, 770.9614, 247.9671
+gas 6: methane 99.15997, nitrogen 0.56734, carbondioxide 0.11887, ethane 0.13489, helium 0.01893
+128.258, 1, 0.7231, 150.5292, 762.7768, 217.5873
+190.376, 8, 4.586, 43.3697, 1886.82, 242.7838
+gas 10: methane 98.36206, nitrogen 1.29427, carbondioxide 0.26024, ethane 0.05756, isobutane 0.00584, isopentane 0.00118, helium 0.01885
+164.853, 1, 1.1705, 26.4159, 41.4807, 306.9105
+189.281, 7, 4.4757, 40.8233, 664.1376, 247.7461
+gas 14: methane 97.18, nitrogen 0.629, carbondioxide 1.711, ethane 0.454, propane 0.022, isobutane 0.002, n-butane 0.002
+172.21, 1.01, 1.2446, 26.2927, 40.9274, 311.59
+172.21, 4.04, 2.8422, 51.1786, 768.7553, 226.3819
+gas 18: methane 96.370276, nitrogen 0.291926, carbondioxide 0.298014, ethane 1.400282, propane 0.780001, isobutane 0.14425, n-butane 0.460146, isopentane 0.0759, n-pentane 0.0549, n-hexane 0.124306
+250.923, 0.7, 1.3884, 27.3845, 37.7607, 391.0359
+248.196, 4.9, 7.2607, 29.8271, 61.4424, 360.1704
+gas 22: methane 95.924, nitrogen 0.089, carbondioxide 2.429, ethane 1.282, propane 0.198, isobutane 0.022, n-butane 0.015, isopentane 0.01, n-pentane 0.001, n-hexane 0.03
+226.742, 0.82, 1.4405, 26.435, 37.5592, 369.3103
+206.951, 5.74, 5.3574, 32.132, 118.9986, 290.6837
+gas 26: methane 95.468539, nitrogen 0.246562, carbondioxide 0.976951, ethane 1.965924, propane 0.687402, isobutane 0.167186, n-butane 0.204834, isopentane 0.0852, n-pentane 0.0655, n-hexane 0.131902
+250.63, 0.68, 1.3487, 27.3181, 37.641, 389.2998
+247.619, 4.76, 7.0659, 29.7633, 60.8363, 357.3487
+gas 30: methane 95.1278, nitrogen 0.4483, carbondioxide 1.5803, ethane 2.1265, propane 0.388, isobutane 0.0852, n-butane 0.0964, isopentane 0.0438, n-pentane 0.0288, n-hexane 0.03745, n-heptane 0.03745
+253.622, 0.63, 1.2721, 27.0798, 37.1594, 393.5439
+246.32, 4.41, 6.6761, 29.3277, 57.7489, 357.8825
+gas 34: methane 94.806, nitrogen 0.084, carbondioxide 3.166, ethane 1.547, propane 0.231, isobutane 0.024, n-butane 0.019, isopentane 0.014, n-pentane 0.028, n-hexane 0.081
+243.239, 1.02, 1.9109, 26.9466, 38.4768, 377.8568
+244.647, 2.04, 3.5755, 27.6726, 43.2386, 367.8769
+gas 42: methane 94.329, nitrogen 0.062, carbondioxide 2.103, ethane 2.31, propane 0.671, isobutane 0.103, n-butane 0.115, isopentane 0.048, n-pentane 0.037, n-hexane 0.222
+257.272, 0.69, 1.4069, 27.5129, 37.8008, 391.1097
+253.008, 4.83, 7.407, 29.8581, 59.9638, 360.8537
+gas 46: methane 94.056896, nitrogen 0.26329, carbondioxide 0.399681, ethane 3.089199, propane 1.372261, isobutane 0.186449, n-butane 0.342525, isopentane 0.0913, n-pentane 0.0874, n-hexane 0.0555, n-heptane 0.0555
+262.726, 0.7, 1.4577, 28.1421, 38.4513, 394.5683
+256.782, 4.9, 7.6129, 30.4703, 61.0288, 363.6269
+gas 50: methane 93.9566, nitrogen 4.5259, carbondioxide 1.5175
+200.355, 1.02, 1.5296, 26.0189, 38.5929, 341.886
+200.355, 7.14, 5.6947, 33.3814, 165.6045, 282.2566
+gas 54: methane 93.502, nitrogen 0.512, carbondioxide 0.957, ethane 3.013, propane 1.005, isobutane 0.292, n-butane 0.27, isopentane 0.133, n-pentane 0.082, n-hexane 0.234
+261.446, 0.73, 1.5083, 28.1281, 38.5628, 391.0259
+258.374, 5.11, 7.9367, 30.5501, 61.8481, 364.2523
+gas 58: methane 92.892, nitrogen 0.86, carbondioxide 1.098, ethane 3.936, propane 0.774, isobutane 0.096, n-butane 0.149, isopentane 0.038, n-pentane 0.028, n-hexane 0.023, n-heptane 0.014, n-octane 0.004, helium 0.04, oxygen 0.003, argon 0.003, hydrogen 0.042
+250.582, 0.63, 1.253, 27.3396, 37.5249, 387.0347
+243.302, 4.41, 6.4354, 29.8073, 60.5611, 348.0343
+gas 66: methane 92.288, nitrogen 0.381, carbondioxide 0.59, ethane 3.521, propane 1.89, isobutane 0.35, n-butane 0.446, isopentane 0.129, n-pentane 0.088, n-hexane 0.317
+268.155, 0.77, 1.6273, 28.9698, 39.5558, 390.1741
+265.472, 5.39, 8.5356, 31.4694, 63.8823, 366.7491
+gas 70: methane 92.07, nitrogen 0.9, carbondioxide 1.97, ethane 4.63, propane 0.35, isobutane 0.03, n-butane 0.04, isopentane 0.01
+197.809, 0.9, 1.326, 26.4561, 39.1504, 332.7869
+207.73, 6.3, 5.3513, 34.424, 163.84, 278.4656
+gas 82: methane 91.003, nitrogen 0.296, carbondioxide 0.515, ethane 4.616, propane 2.009, isobutane 0.447, n-butane 0.56, isopentane 0.179, n-pentane 0.135, n-hexane 0.115, n-heptane 0.084, n-octane 0.041
+286.27, 0.77, 1.7485, 30.0555, 40.4534, 399.9636
+277.948, 5.39, 9.2435, 32.2009, 61.9588, 377.8631
+gas 94: methane 89.741, nitrogen 0.15, carbondioxide 0.962, ethane 4.754, propane 2.37, isobutane 0.568, n-butane 0.683, isopentane 0.275, n-pentane 0.185, n-hexane 0.312
+272.288, 0.8, 1.7087, 29.9828, 40.7953, 383.1035
+271.638, 5.6, 8.9188, 32.8018, 67.3469, 362.4366
+gas 126: methane 86.8952, nitrogen 9.33596, carbondioxide 1.7281, ethane 1.64516, propane 0.09214, isobutane 0.03923, n-butane 0.0264, isopentane 0.00875, n-pentane 0.00485, n-hexane 0.01996, helium 0.20425
+223.005, 0.91, 1.567, 25.9642, 37.2874, 357.5057
+200.595, 6.37, 5.5415, 31.9824, 127.8031, 281.5926
+gas 138: methane 83.29, carbondioxide 7.89, hydrogensulfide 8.82
+213.842, 0.81, 1.3131, 26.1023, 38.0954, 328.7813
+235.049, 5.67, 6.646, 31.414, 90.4126, 302.7502
+gas 178: methane 67.14, nitrogen 0.04, carbondioxide 29.04, ethane 3.13, propane 0.57, isobutane 0.06, isopentane 0.02
+213.384, 0.99, 1.5348, 26.9323, 41.2203, 287.0216
+239.333, 6.93, 6.8148, 38.9092, 155.6734, 256.3172
+gas 190: methane 45.473, nitrogen 3.505, carbondioxide 9.498, ethane 14.676, propane 13.749, isobutane 1.933, n-butane 5.164, isopentane 1.507, n-pentane 1.307, n-hexane 0.738, hydrogensulfide 2.45
+316.239, 0.92, 2.1487, 46.1331, 60.2848, 296.8388
+329.71, 6.44, 10.0244, 56.1982, 117.8224, 284.9953
+gas 202: methane 0.96, nitrogen 0.92, carbondioxide 45.32, ethane 0.96, propane 0.61, isobutane 0.49, n-butane 0.48, isopentane 0.07, n-pentane 0.19, n-hexane 0.04, hydrogensulfide 49.96
+279.182, 1.04, 1.9795, 42.8829, 66.4858, 243.5929
+332.602, 7.28, 8.6213, 71.8525, 254.2379, 209.6807

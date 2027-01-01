@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <Version>1.0.0</Version>
+    <GenerateDocumentationFile>true</GenerateDocumentationFile>
+    <Description>Thermophysical properties of fluids: an independent C# implementation of the CoolProp feature set.</Description>
+    <DataFolder>$(MSBuildThisFileDirectory)..\..\data</DataFolder>
+    <DataArchive>$(MSBuildThisFileDirectory)$(BaseIntermediateOutputPath)data.zip</DataArchive>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <InternalsVisibleTo Include="CoolPropSharp.Tests" />
+    <DataFile Include="$(DataFolder)\**\*" />
+  </ItemGroup>
+
+  <!-- Packs the readable JSON files into one compressed resource, so the library has no loose files to deploy. -->
+  <Target Name="PackData" BeforeTargets="AssignTargetPaths" Inputs="@(DataFile)" Outputs="$(DataArchive)">
+    <MakeDir Directories="$(MSBuildThisFileDirectory)$(BaseIntermediateOutputPath)" />
+    <ZipDirectory SourceDirectory="$(DataFolder)" DestinationFile="$(DataArchive)" Overwrite="true" />
+  </Target>
+
+  <ItemGroup>
+    <EmbeddedResource Include="$(DataArchive)" LogicalName="CoolPropSharp.data.zip" />
+  </ItemGroup>
+
+</Project>

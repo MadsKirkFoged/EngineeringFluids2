@@ -1,0 +1,100 @@
+# Printed viscosities for the models in data/transport/nistir-8209.json and newer-models.json, in uPa.s.
+# The columns are: fluid, temperature in K, name and value of the second input, expected value, relative tolerance.
+# A density of 1e-6 mol/m3 stands for the dilute gas.
+
+# M. L. Huber, NISTIR 8209 (2018), table 7: liquids at 0.9 times the critical temperature and pressure.
+# Six fluids have another equation of state than in the report, so their values differ a little and have a wider tolerance.
+# AddedTransportTests names the equations.
+3-Methylpentane         455.4  Dmolar  5.639e3    83.32561   0.001
+22Dimethylbutane        441    Dmolar  5.585e3    87.42913   0.001
+23Dimethylbutane        450.5  Dmolar  5.652e3    90.14569   0.001
+n-Docosane              713    Dmolar  1.568e3    121.8525   0.001
+Monoethanolamine        604.3  Dmolar  11.24e3    132.2858   0.001
+Diethanolamine          662.8  Dmolar  7.262e3    228.4693   0.001
+n-Pentane               422.7  Dmolar  6.548e3    80.03148   0.001
+Isopentane              414.3  Dmolar  6.562e3    77.32917   0.001
+Neopentane              390.4  Dmolar  6.434e3    92.11549   0.001
+Isohexane               447.9  Dmolar  5.581e3    87.02045   0.001
+Propylene               327.8  Dmolar  10.92e3    74.34686   0.001
+IsoButene               376.3  Dmolar  8.515e3    73.80192   0.001
+trans-2-Butene          385.7  Dmolar  8.529e3    75.84518   0.001
+cis-2-Butene            392.2  Dmolar  8.669e3    76.27209   0.001
+1-Butene                377.4  Dmolar  8.494e3    73.68086   0.001
+Propyne                 362.1  Dmolar  12.571e3   80.62469   0.001
+CycloPropane            358.5  Dmolar  12.343e3   82.90981   0.001
+Cyclopentane            460.5  Dmolar  7.777e3    103.3052   0.001
+DiethylEther              420  Dmolar  7.267e3    82.72072   0.001
+MM                      466.8  Dmolar  3.375e3    84.04997   0.001
+MDM                     508.8  Dmolar  2.366e3    131.0288   0.001
+MD2M                    539.5  Dmolar  1.836e3    130.7664   0.001
+MD3M                    566.1  Dmolar  1.47e3     142.9225   0.03
+MD4M                    587.9  Dmolar  1.229e3    142.4179   0.0035
+D4                      527.8  Dmolar  2.176e3    193.593    0.001
+D5                      556.5  Dmolar  1.718e3    184.5268   0.01
+D6                      581.2  Dmolar  1.371e3    124.8445   0.001
+R40                     374.7  Dmolar  14.671e3   90.87011   0.001
+VinylChloride           382.5  Dmolar  11.537e3   90.53455   0.005
+R1123                   298.6  Dmolar  12.527e3   115.7717   0.0085
+R143a                   311.3  Dmolar  10.627e3   103.2252   0.001
+R1243zf                 339.2  Dmolar  8.901e3    103.5661   0.007
+Dichloroethane          505.4  Dmolar  8.821e3    122.6713   0.001
+HFE143m                 340.1  Dmolar  9.488e3    123.6032   0.001
+R1234ze(Z)              380.9  Dmolar  8.511e3    105.4503   0.001
+R245ca                  402.8  Dmolar  8.056e3    154.9093   0.001
+R365MFC                   414  Dmolar  6.494e3    134.9674   0.001
+R1224YDZ                385.8  Dmolar  7.275e3    113.9872   0.001
+R236FA                  358.3  Dmolar  7.465e3    141.9426   0.001
+R236EA                  371.2  Dmolar  7.645e3    157.3023   0.001
+R1336mzz(Z)               400  Dmolar  6.422e3    121.0332   0.001
+R114                    376.9  Dmolar  6.897e3    152.2317   0.001
+R218                    310.5  Dmolar  6.771e3    144.3991   0.001
+R13I1                   356.8  Dmolar  8.724e3    168.5168   0.001
+RC318                   349.5  Dmolar  6.379e3    188.5507   0.001
+n-Perfluorobutane       347.7  Dmolar  5.405e3    137.8044   0.001
+n-Perfluoropentane      378.9  Dmolar  4.483e3    159.7795   0.001
+n-Perfluorohexane       403.2  Dmolar  3.873e3    170.8344   0.001
+MethylPalmitate         679.5  Dmolar  2.017e3    145.8854   0.001
+MethylLinolenate        694.8  Dmolar  1.949e3    125.1601   0.001
+MethylLinoleate         719.1  Dmolar  1.861e3    148.324    0.001
+MethylOleate            703.8  Dmolar  1.819e3    187.8277   0.001
+MethylStearate          697.5  Dmolar  1.79e3     151.1512   0.001
+Neon                       40  Dmolar  45.956e3   46.73723   0.001
+CarbonylSulfide         340.9  Dmolar  14.426e3   104.7952   0.001
+CarbonMonoxide          119.6  Dmolar  21.287e3   56.70495   0.001
+NitrousOxide            278.6  Dmolar  20.524e3   90.96945   0.001
+EthyleneOxide             422  Dmolar  14.798e3   99.29773   0.001
+SulfurDioxide           387.6  Dmolar  16.843e3   127.4105   0.001
+Chlorine                375.2  Dmolar  15.957e3   160.877    0.001
+Fluorine                  130  Dmolar  29.421e3   81.05026   0.001
+HydrogenChloride        292.2  Dmolar  23.87e3    92.63275   0.001
+DimethylCarbonate       501.3  Dmolar  8.3e3      102.0731   0.001
+
+# S. G. Sotiriadou et al., Int. J. Thermophys. 46 (2025) 3
+Acetone                 300    Dmolar  1e-6       7.6011     0.0001
+Acetone                 300    Dmass   785        309.65     0.0001
+
+# S. Sotiriadou et al., Int. J. Thermophys. 44 (2023) 40
+Ethanol                 300    Dmolar  1e-6       8.9893     0.0001
+Ethanol                 300    Dmass   10         8.9382     0.0001
+Ethanol                 300    Dmass   850        1682.72    0.0001
+
+# S. G. Sotiriadou et al., Int. J. Thermophys. 46 (2025) 133
+Argon                   300    Dmolar  1e-6       22.6840    0.0001
+Argon                   300    Dmass   4          22.7334    0.0001
+Argon                   300    Dmass   700        49.3360    0.0001
+
+# D. Velliadou, M. J. Assael and M. L. Huber (2022)
+R134a                   350    Dmolar  1e-6       13.77874   0.0001
+R134a                   350    Dmass   100        14.70183   0.0001
+R134a                   350    Dmass   1000       107.98464  0.0001
+
+# R. Akasaka et al. (2023). The two gases show which rule of corresponding states the authors use for them.
+R1336mzz(E)             300    Dmolar  1e-6       8.94906    0.0001
+R1336mzz(E)             300    Dmolar  8.5e3      401.367    0.0001
+R1336mzz(E)             300    Dmolar  0.05e3     8.85946    0.0001
+R1336mzz(E)             380    Dmolar  6e3        99.8964    0.0001
+R1336mzz(E)             380    Dmolar  0.5e3      11.8980    0.0001
+R1336mzz(E)             405    Dmolar  3e3        30.8929    0.0001
+
+# R. A. Perkins and M. L. Huber (2020), beside a conductivity
+R1336mzz(Z)             450    Dmass   500        29.937     0.001

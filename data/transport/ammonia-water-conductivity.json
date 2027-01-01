@@ -1,0 +1,15 @@
+{
+  "source": "F. N. Shamsetdinov, Z. I. Zaripov, I. M. Abdulagatov, M. L. Huber, F. M. Gumerov, F. R. Gabitov, A. F. Kazakov, Int. J. Refrig. 36 (2013) 1347, https://doi.org/10.1016/j.ijrefrig.2013.02.008: the Tait-type model in Table 9",
+  "notes": "Difference from the average of the pure liquids in W/(m K), with T in K, p in MPa and the mole fraction x of ammonia: x (1 - x) (A0 + A1 (1 - 2 x)) (1 - A ln|(B + p)/(B + p0)|). A0 and A1: coefficients of T^0, T^1, T^2. A = constant + factor x T^exponent. The ranges are those of the measurements. Table 8 has no pressure between 0.101 and lowest_pressure, see the program.",
+  "A0": [2.28244, -0.03134725, 7.251e-5],
+  "A1": [1.333165, -0.00412631],
+  "A_constant": -0.11753737,
+  "A_factor": 0.00137045,
+  "A_exponent": 0.8,
+  "B": -0.10101664,
+  "p0": 5.066,
+  "lowest_temperature": 278,
+  "highest_temperature": 356,
+  "lowest_pressure": 1.115,
+  "highest_pressure": 20.265
+}

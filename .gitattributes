@@ -1,0 +1,6 @@
+# Git stores every file exactly as it is and never converts line ends.
+#
+# Some files have Windows line ends and some have Unix ones. Without this line, Git for Windows would write all of
+# them with Windows line ends on the next checkout. That would change the texts over several lines inside the code
+# (raw strings), which contain the line ends of their file.
+* -text
